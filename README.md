@@ -6,6 +6,12 @@
 >
 > 仓库中不包含个人室内画面/录像（已剔除所有测试截图、录像等含隐私的媒体文件，仅保留文本/JSON/CSV 级协议证据）。
 
+## 下载 / Release
+
+- **GitHub Release**：[`v1.6.5-ptz`](https://github.com/KouirWu/get-cmotb/releases/tag/v1.6.5-ptz)
+- **完整打包 zip**（65.13 MiB，含本仓库全部内容与 APK）：[`get-cmotb-release-20261230.zip`](https://github.com/KouirWu/get-cmotb/releases/download/v1.6.5-ptz/get-cmotb-release-20261230.zip)
+  - SHA‑256：`33e6186d006ae5ad1337d0571c8192ab7732e391f305f8ff0cbeb0f0fb581356`
+
 ## 目录一览
 
 | 目录 | 内容 |
