@@ -1,0 +1,83 @@
+{
+  "host": "169.254.31.179",
+  "port": 8000,
+  "note": "Read-only probes only: no login/auth headers sent, no config/PTZ/control requests.",
+  "started_at_utc": "2026-12-29T15:21:51.712266+00:00",
+  "probes": [
+    {
+      "name": "connect_only_read",
+      "payload_hex": "",
+      "payload_ascii": "",
+      "started_at_utc": "2026-12-29T15:21:47.096178+00:00",
+      "pre_read_seconds": 1.5,
+      "pre_read_bytes": 0,
+      "pre_read_text": "",
+      "elapsed_ms": 2515.0,
+      "end": null,
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_hex": "",
+      "response_text": ""
+    },
+    {
+      "name": "http_get_root",
+      "payload_hex": "474554202f20485454502f312e310d0a486f73743a203136392e3235342e33312e3137393a383030300d0a557365722d4167656e743a20434d4f54422d726561646f6e6c792d70726f62652f312e300d0a4163636570743a202a2f2a0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_ascii": "GET / HTTP/1.1\r\nHost: 169.254.31.179:8000\r\nUser-Agent: CMOTB-readonly-probe/1.0\r\nAccept: */*\r\nConnection: close\r\n\r\n",
+      "started_at_utc": "2026-12-29T15:21:49.617018+00:00",
+      "pre_read_seconds": 0.5,
+      "pre_read_bytes": 0,
+      "pre_read_text": "",
+      "elapsed_ms": 532.0,
+      "end": "recv_error:ConnectionResetError",
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_hex": "",
+      "response_text": ""
+    },
+    {
+      "name": "isapi_deviceInfo",
+      "payload_hex": "474554202f49534150492f53797374656d2f646576696365496e666f20485454502f312e310d0a486f73743a203136392e3235342e33312e3137393a383030300d0a557365722d4167656e743a20434d4f54422d726561646f6e6c792d70726f62652f312e300d0a4163636570743a206170706c69636174696f6e2f786d6c0d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a",
+      "payload_ascii": "GET /ISAPI/System/deviceInfo HTTP/1.1\r\nHost: 169.254.31.179:8000\r\nUser-Agent: CMOTB-readonly-probe/1.0\r\nAccept: application/xml\r\nConnection: close\r\n\r\n",
+      "started_at_utc": "2026-12-29T15:21:50.146412+00:00",
+      "pre_read_seconds": 0.5,
+      "pre_read_bytes": 0,
+      "pre_read_text": "",
+      "elapsed_ms": 515.0,
+      "end": "recv_error:ConnectionResetError",
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_hex": "",
+      "response_text": ""
+    },
+    {
+      "name": "onvif_GetSystemDateAndTime",
+      "payload_hex": "504f5354202f6f6e7669662f6465766963655f7365727669636520485454502f312e310d0a486f73743a203136392e3235342e33312e3137393a383030300d0a436f6e74656e742d547970653a206170706c69636174696f6e2f736f61702b786d6c3b20636861727365743d7574662d380d0a436f6e74656e742d4c656e6774683a203231330d0a534f4150416374696f6e3a2022687474703a2f2f7777772e6f6e7669662e6f72672f76657231302f6465766963652f7773646c2f47657453797374656d44617465416e6454696d65220d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d225554462d38223f3e0a3c733a456e76656c6f706520786d6c6e733a733d22687474703a2f2f7777772e77332e6f72672f323030332f30352f736f61702d656e76656c6f70652220786d6c6e733a7464733d22687474703a2f2f7777772e6f6e7669662e6f72672f76657231302f6465766963652f7773646c223e0a20203c733a426f64793e3c7464733a47657453797374656d44617465416e6454696d652f3e3c2f733a426f64793e0a3c2f733a456e76656c6f70653e",
+      "payload_ascii": "POST /onvif/device_service HTTP/1.1\r\nHost: 169.254.31.179:8000\r\nContent-Type: application/soap+xml; charset=utf-8\r\nContent-Length: 213\r\nSOAPAction: \"http://www.onvif.org/ver10/device/wsdl/GetSystemDateAndTime\"\r\nConnection: close\r\n\r\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\">\n  <s:Body><tds:GetSystemDateAndTime/></s:Body>\n</s:Envelope>",
+      "started_at_utc": "2026-12-29T15:21:50.654563+00:00",
+      "pre_read_seconds": 0.5,
+      "pre_read_bytes": 0,
+      "pre_read_text": "",
+      "elapsed_ms": 516.0,
+      "end": "recv_error:ConnectionResetError",
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_hex": "",
+      "response_text": ""
+    },
+    {
+      "name": "onvif_GetServices",
+      "payload_hex": "504f5354202f6f6e7669662f6465766963655f7365727669636520485454502f312e310d0a486f73743a203136392e3235342e33312e3137393a383030300d0a436f6e74656e742d547970653a206170706c69636174696f6e2f736f61702b786d6c3b20636861727365743d7574662d380d0a436f6e74656e742d4c656e6774683a203231330d0a534f4150416374696f6e3a2022687474703a2f2f7777772e6f6e7669662e6f72672f76657231302f6465766963652f7773646c2f4765745365727669636573220d0a436f6e6e656374696f6e3a20636c6f73650d0a0d0a3c3f786d6c2076657273696f6e3d22312e302220656e636f64696e673d225554462d38223f3e0a3c733a456e76656c6f706520786d6c6e733a733d22687474703a2f2f7777772e77332e6f72672f323030332f30352f736f61702d656e76656c6f70652220786d6c6e733a7464733d22687474703a2f2f7777772e6f6e7669662e6f72672f76657231302f6465766963652f7773646c223e0a20203c733a426f64793e3c7464733a47657453657276696365732f3e3c2f733a426f64793e0a3c2f733a456e76656c6f70653e",
+      "payload_ascii": "POST /onvif/device_service HTTP/1.1\r\nHost: 169.254.31.179:8000\r\nContent-Type: application/soap+xml; charset=utf-8\r\nContent-Length: 213\r\nSOAPAction: \"http://www.onvif.org/ver10/device/wsdl/GetServices\"\r\nConnection: close\r\n\r\n<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<s:Envelope xmlns:s=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:tds=\"http://www.onvif.org/ver10/device/wsdl\">\n  <s:Body><tds:GetServices/></s:Body>\n</s:Envelope>",
+      "started_at_utc": "2026-12-29T15:21:51.179612+00:00",
+      "pre_read_seconds": 0.5,
+      "pre_read_bytes": 0,
+      "pre_read_text": "",
+      "elapsed_ms": 531.0,
+      "end": "recv_error:ConnectionResetError",
+      "response_bytes": 0,
+      "response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "response_hex": "",
+      "response_text": ""
+    }
+  ]
+}

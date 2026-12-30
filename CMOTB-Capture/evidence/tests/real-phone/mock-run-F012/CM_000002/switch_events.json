@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "sequence_id": "CM_000002",
+  "events": [
+    {
+      "event_id": "SW_0001",
+      "source": "MANUAL",
+      "from_modality": null,
+      "requested_modality": "NIR",
+      "user_click_timestamp": "2026-12-29T16:20:06.034Z",
+      "user_click_monotonic_ms": 2127982,
+      "command_timestamp": null,
+      "command_monotonic_ms": null,
+      "response_timestamp": null,
+      "response_monotonic_ms": null,
+      "response_status": "NOT_SENT_UNSUPPORTED",
+      "response_latency_ms": null,
+      "video_frame_at_command": 100,
+      "video_relative_command_s": 6.666667,
+      "estimated_transition_start": null,
+      "estimated_transition_end": null,
+      "actual_transition_start_frame": null,
+      "actual_transition_end_frame": null,
+      "verification_status": "unverified",
+      "notes": "No verified programmatic modality-control channel for this camera; request was recorded as failed and no command was sent."
+    },
+    {
+      "event_id": "SW_0002",
+      "source": "MANUAL",
+      "from_modality": null,
+      "requested_modality": "RGB",
+      "user_click_timestamp": "2026-12-29T16:20:08.755Z",
+      "user_click_monotonic_ms": 2130704,
+      "command_timestamp": null,
+      "command_monotonic_ms": null,
+      "response_timestamp": null,
+      "response_monotonic_ms": null,
+      "response_status": "NOT_SENT_UNSUPPORTED",
+      "response_latency_ms": null,
+      "video_frame_at_command": 141,
+      "video_relative_command_s": 9.4,
+      "estimated_transition_start": null,
+      "estimated_transition_end": null,
+      "actual_transition_start_frame": null,
+      "actual_transition_end_frame": null,
+      "verification_status": "unverified",
+      "notes": "No verified programmatic modality-control channel for this camera; request was recorded as failed and no command was sent."
+    }
+  ]
+}

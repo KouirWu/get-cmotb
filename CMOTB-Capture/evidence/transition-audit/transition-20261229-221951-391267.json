@@ -1,0 +1,50 @@
+{
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "file_time_base": "1/1000",
+  "frames": 1252,
+  "source_pts_span_seconds": 83.78259999999999,
+  "fps": 14.93150129024404,
+  "video_payload_bps": 766095,
+  "max_relative_pts_error_ms": 0.622222222233404,
+  "nonincreasing_file_pts": 0,
+  "corrupt_frames": [],
+  "exact_adjacent_yuv_repeats": [],
+  "median_interval_ms": 66.71111111111117,
+  "max_interval_ms": 133.5111111111118,
+  "source_intervals_over_1_5x_ms": {
+    "4": 133.33333333333286,
+    "594": 133.4888888888912,
+    "745": 133.5111111111118,
+    "904": 133.37777777778115,
+    "964": 133.42222222222233
+  },
+  "source_nonincreasing_frames": [],
+  "frame_index_base": 1,
+  "chroma_rule": "mean_chroma < 3 for mono, >= 3 for color, five consecutive frames",
+  "events": [
+    {
+      "marker": "testNight2",
+      "marker_seconds": 39.601307999997516,
+      "command_timestamp": null,
+      "response_timestamp": null,
+      "actual_transition_start_frame": null,
+      "actual_transition_end_frame": null,
+      "verification_status": "unverified",
+      "chroma_candidate_frame": 622,
+      "marker_to_arrival_s": 1.9146919999984675
+    },
+    {
+      "marker": "testReturn2",
+      "marker_seconds": 59.146116700001585,
+      "command_timestamp": null,
+      "response_timestamp": null,
+      "actual_transition_start_frame": null,
+      "actual_transition_end_frame": null,
+      "verification_status": "unverified",
+      "chroma_candidate_frame": 1199,
+      "marker_to_arrival_s": 21.103883299998415
+    }
+  ]
+}

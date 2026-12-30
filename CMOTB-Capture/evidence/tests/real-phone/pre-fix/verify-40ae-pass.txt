@@ -1,0 +1,9 @@
+﻿CMOTB Capture decode-level verification  (verify_dataset 1.0.0)
+dataset: E:\RGBT摄像\.toolchain\phone-run1
+
+[OK] CM_000001
+  decoded frames=399  duration=26.6s  avg_fps=15.0  decode_errors=0  frozen_frames=0  pts_gaps=0
+  probe: 320x180 h264  container_frames=399  ffprobe_read_frames=399
+
+summary: 1 sequence(s): ok=1 needs_check=0 inconsistent=0 corrupt=0 failed=0; errors=0 warnings=0 written=0
+RESULT: PASS

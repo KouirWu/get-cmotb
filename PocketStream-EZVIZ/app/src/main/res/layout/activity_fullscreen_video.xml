@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    tools:context=".FullscreenVideoActivity">
+
+    <!-- Fullscreen Video Player -->
+    <SurfaceView
+        android:id="@+id/fullscreenPlayerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Loading/Status Text -->
+    <TextView
+        android:id="@+id/loadingText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="连接中…"
+        android:textColor="@android:color/white"
+        android:textSize="18sp"
+        android:background="#80000000"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible" />
+
+    <!-- Back Button (top-left) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/backButton"
+        style="@style/Widget.Material3.Button.IconButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_margin="16dp"
+        android:contentDescription="Back"
+        app:icon="@android:drawable/ic_menu_close_clear_cancel"
+        app:iconTint="@android:color/white"
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="32dp"
+        app:strokeWidth="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Recording Indicator (top-right, visible when recording) -->
+    <LinearLayout
+        android:id="@+id/recordingIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="85dp"
+        android:background="#80000000"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="@id/fullscreenPlayerView"
+        app:layout_constraintTop_toTopOf="@id/fullscreenPlayerView"
+        tools:visibility="visible">
+
+        <!-- Red recording dot -->
+        <View
+            android:id="@+id/recordingDot"
+            android:layout_width="12dp"
+            android:layout_height="12dp"
+            android:background="@drawable/recording_dot"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Timer display -->
+        <TextView
+            android:id="@+id/recordingTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- Stale Stream Indicator (top-center, visible when stream data stops flowing) -->
+    <TextView
+        android:id="@+id/staleIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="monospace"
+        android:textColor="#FF1744"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="STALE 3s"
+        tools:visibility="visible" />
+
+    <!-- Screenshot Button (left of the PTZ pad, above Record) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/screenshotButton"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="8dp"
+        android:text="截图"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:gravity="center"
+        app:backgroundTint="#80000000"
+        app:strokeWidth="0dp"
+        app:layout_constraintEnd_toStartOf="@id/ptzPadContainer"
+        app:layout_constraintBottom_toTopOf="@id/recordButton" />
+
+    <!-- Record Button (left of the PTZ pad, below Screenshot) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/recordButton"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="110dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="10dp"
+        android:text="@string/record_start"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:gravity="center"
+        app:backgroundTint="#80000000"
+        app:strokeWidth="0dp"
+        app:layout_constraintEnd_toStartOf="@id/ptzPadContainer"
+        app:layout_constraintBottom_toBottomOf="@id/ptzPadContainer" />
+
+
+    <!-- Hidden latency diagnostic HUD: long-press the EZVIZ status line to toggle.
+         Shows this device's wall clock with milliseconds on top of the preview so a
+         photo of the phone held in front of the camera reveals the real preview delay. -->
+    <TextView
+        android:id="@+id/latencyHud"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="64dp"
+        android:background="#CC000000"
+        android:fontFamily="monospace"
+        android:paddingStart="8dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="4dp"
+        android:text="时间 --:--:--.---"
+        android:textColor="@android:color/white"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="@id/fullscreenPlayerView"
+        app:layout_constraintTop_toTopOf="@id/fullscreenPlayerView" />
+
+    <!-- Real imaging modality status (read-back from camera 1067/1068) -->
+    <TextView
+        android:id="@+id/modalityStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="84dp"
+        android:background="#99000000"
+        android:fontFamily="monospace"
+        android:paddingStart="12dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="4dp"
+        android:text="萤石模式：--"
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="@id/fullscreenPlayerView"
+        app:layout_constraintEnd_toEndOf="@id/fullscreenPlayerView"
+        app:layout_constraintStart_toStartOf="@id/fullscreenPlayerView" />
+
+    <!-- Day/night modality buttons: vertical column above the PTZ pad (AUTO -> RGB -> NIR) -->
+    <LinearLayout
+        android:id="@+id/modalityBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="10dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/ptzPadContainer"
+        app:layout_constraintEnd_toEndOf="@id/fullscreenPlayerView">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/modalityAutoButton"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="AUTO"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:backgroundTint="#80000000"
+            app:strokeWidth="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/modalityRgbButton"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="RGB"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:backgroundTint="#80000000"
+            app:strokeWidth="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/modalityNirButton"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="110dp"
+            android:layout_height="wrap_content"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="NIR"
+            android:textColor="@android:color/white"
+            android:textSize="12sp"
+            app:backgroundTint="#80000000"
+            app:strokeWidth="0dp" />
+    </LinearLayout>
+
+    <!-- PTZ cross pad: press-and-hold to rotate, release to stop. Bottom-right corner. -->
+    <LinearLayout
+        android:id="@+id/ptzPadContainer"
+        android:layout_width="146dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="14dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@id/fullscreenPlayerView"
+        app:layout_constraintEnd_toEndOf="@id/fullscreenPlayerView">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ptzUpButton"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text="@string/ptz_arrow_up"
+            android:textColor="@android:color/white"
+            android:textSize="22sp"
+            app:backgroundTint="#99000000"
+            app:cornerRadius="10dp"
+            app:strokeWidth="0dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/ptzLeftButton"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="@string/ptz_arrow_left"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                app:backgroundTint="#99000000"
+                app:cornerRadius="10dp"
+                app:strokeWidth="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/ptzSpeedButton"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="@string/ptz_speed_format"
+                android:textColor="@android:color/white"
+                android:textSize="11sp"
+                app:backgroundTint="#80000000"
+                app:cornerRadius="10dp"
+                app:strokeWidth="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/ptzRightButton"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:minWidth="0dp"
+                android:minHeight="0dp"
+                android:padding="0dp"
+                android:text="@string/ptz_arrow_right"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                app:backgroundTint="#99000000"
+                app:cornerRadius="10dp"
+                app:strokeWidth="0dp" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ptzDownButton"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:padding="0dp"
+            android:text="@string/ptz_arrow_down"
+            android:textColor="@android:color/white"
+            android:textSize="22sp"
+            app:backgroundTint="#99000000"
+            app:cornerRadius="10dp"
+            app:strokeWidth="0dp" />
+
+        <TextView
+            android:id="@+id/ptzStatusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="#80000000"
+            android:gravity="center"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:paddingStart="4dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="3dp"
+            android:text="@string/ptz_hint_hold"
+            android:textColor="@android:color/white"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

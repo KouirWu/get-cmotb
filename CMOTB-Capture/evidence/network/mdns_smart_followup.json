@@ -1,0 +1,126 @@
+{
+  "started_at_utc": "2026-12-29T15:23:57.470902+00:00",
+  "steps": [
+    {
+      "query": {
+        "name": "_smart._tcp.local",
+        "qtype": 12
+      },
+      "replies": [
+        {
+          "from": "169.254.31.179:5353",
+          "bytes": 152,
+          "sha256": "<HEX>",
+          "parsed": {
+            "answers": [
+              {
+                "name": "_smart._tcp.local",
+                "type": 12,
+                "ttl": 10,
+                "ptr": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local"
+              }
+            ],
+            "authorities": [],
+            "id": 28929,
+            "flags": "0x8400",
+            "qd": 1,
+            "an": 1,
+            "ns": 0,
+            "ar": 3
+          }
+        }
+      ]
+    },
+    {
+      "query": {
+        "name": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local",
+        "qtype": 33
+      },
+      "replies": [
+        {
+          "from": "169.254.31.179:5353",
+          "bytes": 125,
+          "sha256": "<HEX>",
+          "parsed": {
+            "answers": [
+              {
+                "name": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local",
+                "type": 33,
+                "ttl": 10,
+                "priority": 0,
+                "weight": 0,
+                "port": 50100,
+                "target": "(none).local"
+              }
+            ],
+            "authorities": [],
+            "id": 29184,
+            "flags": "0x8400",
+            "qd": 1,
+            "an": 1,
+            "ns": 0,
+            "ar": 1
+          }
+        }
+      ]
+    },
+    {
+      "query": {
+        "name": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local",
+        "qtype": 16
+      },
+      "replies": [
+        {
+          "from": "169.254.31.179:5353",
+          "bytes": 95,
+          "sha256": "<HEX>",
+          "parsed": {
+            "answers": [
+              {
+                "name": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local",
+                "type": 16,
+                "ttl": 10,
+                "txt": [
+                  ""
+                ]
+              }
+            ],
+            "authorities": [],
+            "id": 29185,
+            "flags": "0x8400",
+            "qd": 1,
+            "an": 1,
+            "ns": 0,
+            "ar": 0
+          }
+        }
+      ]
+    },
+    {
+      "query": {
+        "name": "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local",
+        "qtype": 1
+      },
+      "replies": []
+    },
+    {
+      "query": {
+        "name": "_ezviz._tcp.local",
+        "qtype": 12
+      },
+      "replies": []
+    },
+    {
+      "query": {
+        "name": "_easylink._tcp.local",
+        "qtype": 12
+      },
+      "replies": []
+    }
+  ],
+  "instances_found": [
+    "HIKVISION&CS-C6CN-3B2WFR&<redacted>&ALARMREPORT._smart._tcp.local"
+  ],
+  "sensitive_values_collected": 5,
+  "completed_at_utc": "2026-12-29T15:24:13.530576+00:00"
+}

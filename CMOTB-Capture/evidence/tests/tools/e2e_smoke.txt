@@ -1,0 +1,64 @@
+== CMOTB Capture quality-tools end-to-end smoke ==
+NOTE: all sequences below are synthetic ffmpeg fixtures; NOT real-device evidence.
+tmp: C:\Users\KouirWu\AppData\Local\Temp\dsh-nd9dR4\cmotb_e2e_ckshro6y
+python: 3.9.13
+ffmpeg: E:\RGBT摄像\tools\ffmpeg.exe
+ffprobe: E:\RGBT摄像\vendor\ffmpeg\verified-extracted\ffmpeg-9.0.2-essentials_build\bin\ffprobe.exe
+
+== 1. generate synthetic dataset (normal, frozen, pts_gap, switch, h265) ==
+sequence dirs: CM_000001, CM_000002, CM_000003, CM_000004, CM_000005
+
+== 2. validate_dataset.py <dataset> --json ==
+exit=0 valid=True errors=0 warnings=0 sequences=[('CM_000001', True), ('CM_000002', True), ('CM_000003', True), ('CM_000004', True), ('CM_000005', True)]
+[PASS] schema validation passes on the synthetic dataset
+
+== 3. verify_dataset.py <dataset> --format json (decode-level) ==
+exit=0 overall_passed=True summary={"sequences": 5, "ok": 3, "needs_check": 2, "inconsistent": 0, "corrupt": 0, "failed": 0, "errors": 0, "warnings": 2, "written": 0}
+statuses: {"CM_000001": "ok", "CM_000002": "needs_check", "CM_000003": "needs_check", "CM_000004": "ok", "CM_000005": "ok"}
+  CM_000001 status=ok frames=30 fps=15.0 duration_s=2.0 frozen=0 decode_errors=0 gaps=0
+  CM_000002 status=needs_check frames=30 fps=15.0 duration_s=2.0 frozen=3 decode_errors=0 gaps=0
+  CM_000003 status=needs_check frames=30 fps=12.1622 duration_s=2.466667 frozen=0 decode_errors=0 gaps=1
+  CM_000004 status=ok frames=60 fps=15.0 duration_s=4.0 frozen=0 decode_errors=0 gaps=0
+  CM_000005 status=ok frames=30 fps=15.0 duration_s=2.0 frozen=0 decode_errors=0 gaps=0
+[PASS] verify exits 0 (only needs_check warnings)
+[PASS] normal/switch/h265 are ok; frozen/pts_gap are needs_check -- {'CM_000001': 'ok', 'CM_000002': 'needs_check', 'CM_000003': 'needs_check', 'CM_000004': 'ok', 'CM_000005': 'ok'}
+[PASS] frozen frames measured from ffmpeg framemd5 (not from report) -- frozen_frames=3
+[PASS] PTS gap measured from decoded PTS -- gaps=[{"from_frame": 14, "to_frame": 15, "gap_ms": 533.333, "expected_ms": 66.667, "threshold_ms": 100.0, "baseline_source": "nominal"}]
+
+== 4. verify_dataset.py <switch sequence> --write --format json ==
+exit=0 status=ok write={"written": true, "backup_preexisting": false}
+written path: C:\Users\KouirWu\AppData\Local\Temp\dsh-nd9dR4\cmotb_e2e_ckshro6y\SYNTHETIC_ONLY_DATASET\CM_000004\quality_report.json
+backup path:  C:\Users\KouirWu\AppData\Local\Temp\dsh-nd9dR4\cmotb_e2e_ckshro6y\SYNTHETIC_ONLY_DATASET\CM_000004\quality_report.on_device.json
+report keys: actual_average_fps, decode_errors, decode_verification, duration_s, frozen_frames, generated_at_utc, generator, generator_version, modality_switch_command_success_rate, modality_switch_details, modality_switch_verification, nir_phase_fps, notes, on_device_report, recording_integrity, recording_integrity_details, rgb_phase_fps, schema_version, sequence_id, stream_interruptions, suspected_duplicate_frames, timestamp_anomalies, timestamp_anomaly_details, total_frames, transition_phase_fps, verification_level, video_timestamp_gaps
+report.provenance: generator=cmotb-capture-tools verification_level=decode_verified on_device_report=dict
+[PASS] --write produced decode_verified report with provenance + on_device_report
+[PASS] measured frozen/decode_errors are real numbers
+validate after --write: exit=0 valid=True
+[PASS] validator still accepts the rewritten report
+
+== 5. negative: missing video.mp4 ==
+validate: exit=1 valid=False error_codes=['E_FILE_MISSING']
+[PASS] validator reports missing video.mp4 as an error
+verify: exit=1 status=failed errors=['E_VIDEO_MISSING']
+[PASS] verify reports missing video explicitly without crashing
+
+== 6. negative: forged verified switch event (no actual frames) ==
+validate: exit=1 valid=False error_codes=['E_EVENT_VERIFIED_WITHOUT_FRAMES']
+[PASS] forged 'verified' event without actual frames is rejected
+
+== 7. build_dataset_index.py --check ==
+exit=0 status=up_to_date sequence_count=5 changed=False
+[PASS] dataset_index.csv is up to date
+
+== 8. export_dataset.py --format zip --verify + extract + validate + verify ==
+exit=0 ok=True format=zip files=32 bytes=223515 verified={"ok": true, "checked_entries": 32, "mismatches": []}
+[PASS] zip export succeeds and verifies
+zip entries: 32; bad path entries: 0; has dataset_index.csv: True
+[PASS] zip keeps CM_XXXXXX/... layout with dataset_index.csv
+validate extracted: exit=0 valid=True
+[PASS] extracted dataset validates
+verify extracted: exit=0 summary={"sequences": 5, "ok": 3, "needs_check": 2, "inconsistent": 0, "corrupt": 0, "failed": 0, "errors": 0, "warnings": 2, "written": 0}
+[PASS] extracted dataset verifies with the same statuses -- {'CM_000001': 'ok', 'CM_000002': 'needs_check', 'CM_000003': 'needs_check', 'CM_000004': 'ok', 'CM_000005': 'ok'}
+
+== summary ==
+checks: 16/16 passed

@@ -1,0 +1,43 @@
+===== none =====
+mode=none
+cwd=E:\RGBT摄像\EZVIZ-CMOTB-Capture\results\sdk\Studio
+initcfg_called=0
+setlog_result=False
+init_result=True init_err=0
+sdk_version_raw=393217 hex=0x00060001
+login_localhost_result=-1 login_localhost_err=17
+===== path_studio =====
+mode=path_studio
+cwd=E:\RGBT摄像\EZVIZ-CMOTB-Capture\results\sdk\Studio
+initcfg_called=0
+initcfg_result=True initcfg_err=0
+setlog_result=False
+init_result=True init_err=0
+sdk_version_raw=393217 hex=0x00060001
+login_localhost_result=-1 login_localhost_err=17
+===== path_com =====
+mode=path_com
+cwd=E:\RGBT摄像\EZVIZ-CMOTB-Capture\results\sdk\Studio
+initcfg_called=0
+initcfg_result=True initcfg_err=0
+setlog_result=False
+init_result=True init_err=0
+sdk_version_raw=393217 hex=0x00060001
+login_localhost_result=-1 login_localhost_err=17
+===== cwd_studio =====
+mode=cwd_studio
+cwd=E:\RGBT摄像\EZVIZ-CMOTB-Capture\results\sdk\Studio
+initcfg_called=0
+setlog_result=False
+init_result=True init_err=0
+sdk_version_raw=393217 hex=0x00060001
+login_localhost_result=-1 login_localhost_err=17
+===== cwd_studio_path2 =====
+mode=cwd_studio_path2
+cwd=E:\RGBT摄像\EZVIZ-CMOTB-Capture\results\sdk\Studio
+initcfg_called=0
+initcfg_result=True initcfg_err=0
+setlog_result=False
+init_result=True init_err=0
+sdk_version_raw=393217 hex=0x00060001
+login_localhost_result=-1 login_localhost_err=17

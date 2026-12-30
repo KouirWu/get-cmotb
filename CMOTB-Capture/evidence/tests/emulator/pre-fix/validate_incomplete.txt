@@ -1,0 +1,17 @@
+﻿CMOTB Capture dataset validation  (schema 1.0, validator 1.0.0)
+target: E:\RGBT摄像\.toolchain\pre-fix-validate
+kind:   dataset
+
+[FAIL] CM_000001  (4 error(s), 0 warning(s))
+  ERROR [E_FILE_MISSING] (metadata.json) 缺少必需文件 metadata.json
+  ERROR [E_FILE_MISSING] (video.mp4) 缺少必需文件 video.mp4
+  ERROR [E_FILE_MISSING] (quality_report.json) 缺少必需文件 quality_report.json
+  ERROR [E_FILE_MISSING] (metadata.json) 缺少必需文件 metadata.json
+
+dataset_index.csv: FAIL (0 data row(s), 0 diff(s))
+
+dataset-level findings:
+  ERROR [E_INDEX_MISSING] (dataset_index.csv) 数据集根目录缺少 dataset_index.csv
+
+summary: 1 sequence(s), 0 valid; 5 error(s), 0 warning(s)
+RESULT: INVALID

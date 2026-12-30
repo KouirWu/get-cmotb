@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CMOTB Capture</string>
+    <string name="notif_channel_name">录像采集</string>
+    <string name="notif_channel_desc">前台录像服务的状态通知</string>
+</resources>

@@ -1,0 +1,30 @@
+2026-12-29T16:19:42.954Z INFO  engine       connect requested (attempt=1)
+2026-12-29T16:19:42.960Z INFO  engine       CONNECT rtsp://127.0.0.1:55485/h264_stream via TEST-ONLY default network (WIFI)
+2026-12-29T16:19:42.969Z INFO  rtsp         OPTIONS rtsp://127.0.0.1:55485/h264_stream
+2026-12-29T16:19:42.974Z INFO  rtsp         OPTIONS -> 200 OK; Public=OPTIONS, DESCRIBE, SETUP, PLAY, GET_PARAMETER, TEARDOWN
+2026-12-29T16:19:42.975Z INFO  rtsp         DESCRIBE rtsp://127.0.0.1:55485/h264_stream
+2026-12-29T16:19:42.979Z INFO  rtsp         DESCRIBE -> 200 OK; SDP 446 字节; Server=cmotb-mock-rtsp-server/TEST-ONLY
+2026-12-29T16:19:42.983Z INFO  rtsp         SDP track: pt=96 H.264 90000Hz control=rtsp://127.0.0.1:55485/h264_stream/trackID=0 packetization-mode=1 sprop(sps=1,pps=1,vps=0) resolution=320x180
+2026-12-29T16:19:42.984Z INFO  rtsp         SETUP rtsp://127.0.0.1:55485/h264_stream/trackID=0 (RTP/AVP/TCP;unicast;interleaved=0-1)
+2026-12-29T16:19:42.989Z INFO  rtsp         SETUP -> 200 OK; Transport=RTP/AVP/TCP;unicast;interleaved=0-1;ssrc=5A17C0DE;mode=PLAY; Session established
+2026-12-29T16:19:42.990Z INFO  rtsp         PLAY rtsp://127.0.0.1:55485/h264_stream (Session)
+2026-12-29T16:19:42.994Z INFO  rtsp         PLAY -> 200 OK
+2026-12-29T16:19:42.995Z INFO  rtsp         RTSP session established: codec=H.264 320x180 channels=0/1 auth=none
+2026-12-29T16:19:42.995Z INFO  rtsp         SDP: codec=H.264 320x180 pt=96 clock=90000 framerate=? sdp_bytes=446 transport=RTP/AVP/TCP;unicast;interleaved=0-1;ssrc=5A17C0DE;mode=PLAY
+2026-12-29T16:19:42.996Z INFO  rtsp         CONNECTED session=7ae25adf auth=none server=cmotb-mock-rtsp-server/TEST-ONLY options=200 describe=200
+2026-12-29T16:19:42.998Z INFO  rtsp         read loop started (rtp channel 0, idle timeout 10000 ms)
+2026-12-29T16:19:43.152Z INFO  preview      MediaCodec configured for H.264 (320x180), surface attached
+2026-12-29T16:19:43.172Z INFO  preview      decoder output 320x180
+2026-12-29T16:19:59.182Z INFO  recording    START wait_for_idr requested seq=CM_000002 codec=H.264 path=/h264_stream target_fps=15.0
+2026-12-29T16:19:59.183Z INFO  recording    START accepted seq=CM_000002 codec=H.264 target_fps=15.0 free_bytes=22483152896
+2026-12-29T16:19:59.369Z INFO  recording    muxer started: codec=H.264 320x180 (from SPS/SDP) csd=(sps=1,pps=1,vps=0) pass-through
+2026-12-29T16:19:59.374Z INFO  recording    first frame written: frame_index=0 pts=1470000 keyframe=true size=2977 idr_wait_ms=-1798559077838
+2026-12-29T16:20:03.017Z DEBUG rtsp         keepalive GET_PARAMETER sent (CSeq 5)
+2026-12-29T16:20:03.033Z DEBUG rtsp         keepalive GET_PARAMETER -> 200 OK
+2026-12-29T16:20:06.037Z INFO  modality     REQUEST NIR event=SW_0001 status=NOT_SENT_UNSUPPORTED command_sent=false verified=false frame_at_command=100 recording_continues=true
+2026-12-29T16:20:06.038Z INFO  modality     request NIR while recording: event=SW_0001 status=NOT_SENT_UNSUPPORTED command_sent=false verified=false recording_continues=true
+2026-12-29T16:20:08.758Z INFO  modality     REQUEST RGB event=SW_0002 status=NOT_SENT_UNSUPPORTED command_sent=false verified=false frame_at_command=141 recording_continues=true
+2026-12-29T16:20:08.758Z INFO  modality     request RGB while recording: event=SW_0002 status=NOT_SENT_UNSUPPORTED command_sent=false verified=false recording_continues=true
+2026-12-29T16:20:17.985Z INFO  recording    STOP requested by operator seq=CM_000002
+2026-12-29T16:20:17.986Z INFO  recording    STOP requested by operator seq=CM_000002 frames=280 phase=RECORDING
+2026-12-29T16:20:18.008Z INFO  recording    FINALIZED seq=CM_000002 frames=280 duration_s=18.67 fps=15.0 integrity=complete data_quality_status=ok muxer_errors=0 video=video.mp4 (381619 B) anomalies=0 events=2

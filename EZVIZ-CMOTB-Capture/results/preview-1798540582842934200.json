@@ -1,0 +1,17 @@
+{
+  "codec": "h264",
+  "frames": 921,
+  "pts_missing": 1,
+  "pts_nonincreasing": 0,
+  "corrupt": 0,
+  "decode_errors": 0,
+  "max_gap_ms": 133.51,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "elapsed_s": 60.032,
+  "status": "sample_complete",
+  "path": "/h264_stream",
+  "finished_utc": "2026-12-29T10:36:22.840933+00:00"
+}

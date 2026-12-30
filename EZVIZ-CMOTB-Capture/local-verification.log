@@ -1,0 +1,4 @@
+LOCAL VERIFICATION ONLY. No camera was connected.
+PASS: mocked ONVIF HTTP 500 authentication fault, identity, media profile, imaging and ISAPI reads; off-target URLs rejected.
+PASS: mocked network timeout is reported without claiming device or protocol support.
+PASS: synthetic H.264 decoded 20 frames at 160x96, 10 FPS by PTS; no PTS regressions.

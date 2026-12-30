@@ -1,0 +1,76 @@
+{
+  "tool": "CMOTB-Capture-RTSP-Probe/1.0",
+  "scope": "read-only RTSP-over-TCP transport and auth probe",
+  "host": "127.0.0.1",
+  "port": 18555,
+  "path": "/h264_stream",
+  "authenticated": true,
+  "steps": [
+    {
+      "step": "tcp_connect",
+      "ok": true
+    },
+    {
+      "step": "options",
+      "status": 200,
+      "public": "OPTIONS, DESCRIBE, SETUP, PLAY, GET_PARAMETER, TEARDOWN"
+    },
+    {
+      "step": "describe",
+      "status": 200,
+      "authenticated": true
+    },
+    {
+      "step": "setup",
+      "status": 200
+    },
+    {
+      "step": "play",
+      "status": 200
+    }
+  ],
+  "success": true,
+  "options_status": 200,
+  "public_methods": "OPTIONS, DESCRIBE, SETUP, PLAY, GET_PARAMETER, TEARDOWN",
+  "describe_status": 200,
+  "sdp": {
+    "media": [
+      {
+        "type": "video",
+        "port": "0",
+        "protocol": "RTP/AVP",
+        "payload_types": [
+          "96"
+        ],
+        "control": "trackID=0",
+        "rtpmap": {
+          "96": "H264/90000"
+        },
+        "fmtp": {
+          "96": "packetization-mode=1;profile-level-id=42c016;sprop-parameter-sets=Z0LAFtkAoC/5cBEAAAMAAQAAAwAeDxYuSA==,aMuDyyA="
+        }
+      }
+    ],
+    "session_control": "*",
+    "range": [
+      "npt=0-6.000"
+    ]
+  },
+  "server": "cmotb-mock-rtsp-server/TEST-ONLY",
+  "setup_status": 200,
+  "play_status": 200,
+  "rtp_sample": {
+    "rtp_packets": 28,
+    "rtp_bytes": 21124,
+    "rtcp_packets": 0,
+    "rtp_payload_types": {
+      "96": 28
+    },
+    "first_rtp_after_play_s": 0.0,
+    "last_rtp_after_play_s": 1.125,
+    "errors": 0
+  },
+  "teardown_status": 200,
+  "elapsed_s": 1.222,
+  "finished_at_utc": "2026-12-29T15:29:03Z"
+}

@@ -1,0 +1,61 @@
+{
+    "captured_at":  "2026-12-29T23:27:21.4596575+08:00",
+    "interface":  "以太网",
+    "ipv4":  [
+                 {
+                     "IPAddress":  "192.168.1.100",
+                     "PrefixLength":  24,
+                     "AddressState":  4,
+                     "InterfaceIndex":  8
+                 },
+                 {
+                     "IPAddress":  "169.254.31.178",
+                     "PrefixLength":  16,
+                     "AddressState":  4,
+                     "InterfaceIndex":  8
+                 }
+             ],
+    "routes":  [
+                   {
+                       "DestinationPrefix":  "255.255.255.255/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "224.0.0.0/4",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "192.168.1.255/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "192.168.1.100/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "192.168.1.0/24",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "169.254.255.255/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "169.254.31.178/32",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "DestinationPrefix":  "169.254.0.0/16",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   }
+               ],
+    "note":  "Read-only snapshot after authorized temporary address 169.254.31.178/16 was added by root session; removal is performed by root after report delivery."
+}

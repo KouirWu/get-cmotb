@@ -1,0 +1,18 @@
+{
+  "codec": "h264",
+  "advertised_fps": null,
+  "resolution": [
+    1280,
+    720
+  ],
+  "valid_timestamp_frames": 327,
+  "missing_timestamp_frames": 1,
+  "timestamp_span_s": 21.746177777777778,
+  "elapsed_s": 20.0,
+  "decode_errors": 0,
+  "corrupt": 0,
+  "nonincreasing_timestamps": 0,
+  "source_average_fps": 14.991140205481832,
+  "median_gap_ms": 66.71111111111117,
+  "max_gap_ms": 67.57777777777818
+}

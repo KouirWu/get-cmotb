@@ -1,0 +1,56 @@
+{
+  "host": "169.254.31.179",
+  "started_at": "2026-12-30 12:40:02",
+  "t0_monotonic": 3340.8088522,
+  "actions": [
+    {
+      "t_request": 9.666,
+      "t_done": 10.33,
+      "label": "force_day",
+      "target_mode": 0,
+      "readback_mode": 0,
+      "readback_ok": true,
+      "error": null
+    },
+    {
+      "t_request": 23.331,
+      "t_done": 24.078,
+      "label": "force_night",
+      "target_mode": 1,
+      "readback_mode": 1,
+      "readback_ok": true,
+      "error": null
+    },
+    {
+      "t_request": 40.079,
+      "t_done": 40.889,
+      "label": "restore_auto",
+      "target_mode": 2,
+      "readback_mode": 2,
+      "readback_ok": true,
+      "error": null
+    }
+  ],
+  "reads": [
+    {
+      "t": 0.23,
+      "label": "baseline_after_rec_start",
+      "mode": 2,
+      "record_sha256": "2890821489b589b8"
+    },
+    {
+      "t": 53.89,
+      "label": "final",
+      "mode": 2,
+      "record_sha256": "2890821489b589b8"
+    }
+  ],
+  "baseline_mode": 2,
+  "baseline_b64": "AAAAmDIyMjIyAAAAZAAAAAAAAAABAAAAAAAAAAEyAAAAAJxAAAAAAAAAAAAAAAAAAAAAAAAyAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAEAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAATIyMgAAAAABAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+  "recording_start_t": 0.23,
+  "baseline_read_t": 0.23,
+  "recording_stop_t": 54.028,
+  "ffmpeg_returncode": 0,
+  "final_mode": 2,
+  "finished_at": "2026-12-30 12:40:57"
+}

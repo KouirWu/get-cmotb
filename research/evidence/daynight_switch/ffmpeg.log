@@ -1,0 +1,2 @@
+[in#0 @ 000001544cca1280] Missing PPS in sprop-parameter-sets, ignoring
+[matroska @ 000001544f50a240] Timestamps are unset in a packet for stream 0. This is deprecated and will stop working in the future. Fix your code to set the timestamps properly

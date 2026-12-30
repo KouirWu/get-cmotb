@@ -1,0 +1,15 @@
+{
+    "captured_at":  "2026-12-29T23:33:34.1776955+08:00",
+    "purpose":  "Snapshot after lead removed the temporary camera-link address 169.254.31.178/16",
+    "interface_index":  8,
+    "ipv4":  [
+                 {
+                     "IPAddress":  "192.168.1.100",
+                     "PrefixLength":  24,
+                     "AddressState":  4
+                 }
+             ],
+    "temporary_address_removed":  true,
+    "original_address_retained":  true,
+    "note":  "Camera link no longer configured after evidence collection; re-add only for an authorized session."
+}

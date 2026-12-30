@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketStream 采集</string>
+
+    <!-- 网络共享 -->
+    <string name="tethering_title">网络共享</string>
+    <string name="tethering_description">请在系统设置中开启 USB 或以太网网络共享，然后刷新。</string>
+    <string name="tethering_usb_connected">USB 共享已开启</string>
+    <string name="tethering_ethernet_connected">以太网共享已开启</string>
+    <string name="tethering_disconnected">未检测到网络共享</string>
+    <string name="refresh_app">刷新</string>
+
+    <!-- 连接 -->
+    <string name="connect_button">连接相机</string>
+    <string name="connect_idle">准备连接</string>
+    <string name="connect_in_progress">正在扫描…</string>
+    <string name="connect_success">相机已连接</string>
+    <string name="connect_failed">连接失败</string>
+    <string name="connect_no_devices">未发现设备</string>
+
+    <!-- 相机配置 -->
+    <string name="browser_title">相机设置</string>
+    <string name="browser_description">打开相机系统设置网页</string>
+    <string name="start_browser">打开网页</string>
+    <string name="target_ip_label">相机 IP：</string>
+    <string name="no_target_ip">未配置</string>
+    <string name="browser_error">无法打开浏览器</string>
+
+    <!-- 视频流 -->
+    <string name="video_stream_title">实时视频</string>
+    <string name="video_stream_description">在本机接收 UDP 视频流</string>
+    <string name="video_stream_description_rtsp">连接相机的 RTSP 视频流</string>
+    <string name="stream_url_label_rtsp">视频源：</string>
+    <string name="stream_url_label_udp">手机 IP：</string>
+    <string name="stream_ip_not_detected">未检测到</string>
+    <string name="launch_stream">进入预览</string>
+    <string name="stream_status">流状态</string>
+    <string name="record_start">录制</string>
+    <string name="record_stop">停止</string>
+
+    <string name="ezviz_section_title">萤石本地日夜控制</string>
+    <string name="ezviz_verification_code_label">设备验证码</string>
+    <string name="ezviz_command_port_label">本地 SDK 端口</string>
+    <string name="ezviz_control_info">仅用于本地 RGB/NIR/AUTO 日夜切换（8000 端口）。验证码加密保存，不会上传云端。</string>
+    <string name="ezviz_code_required">请先在设置中填写萤石设备验证码。</string>
+    <string name="watermark_timestamp_title">显示时间水印（右下角）</string>
+    <string name="watermark_timestamp_summary">相机叠加的日期时间；关闭后预览与录像均不再显示</string>
+    <string name="watermark_logo_title">显示 Logo 水印（左上角）</string>
+    <string name="watermark_logo_summary">相机叠加的萤石标识；关闭后预览与录像均不再显示</string>
+    <string name="watermark_camera_ip_label">相机 IP</string>
+    <string name="watermark_refresh">读取状态</string>
+    <string name="watermark_status_idle">开关打开表示显示水印；修改后写入相机并回读校验，立即对新画面生效。</string>
+    <string name="watermark_need_code">请先在上方填写设备验证码，再点击“读取状态”。</string>
+    <string name="watermark_need_ip">请填写正确的相机 IPv4（或先在首页连接相机自动获取）。</string>
+    <string name="watermark_reading">正在从相机读取水印状态…</string>
+    <string name="watermark_synced">已与相机同步（开关打开 = 显示水印）。</string>
+    <string name="watermark_synced_toast">水印状态已同步</string>
+    <string name="watermark_read_failed">读取失败：%1$s</string>
+    <string name="watermark_writing">正在写入相机并回读校验…</string>
+    <string name="watermark_updated">已写入相机并回读确认，对新画面/新录像生效。</string>
+    <string name="watermark_updated_toast">%1$s已%2$s（已回读确认）</string>
+    <string name="watermark_name_timestamp">时间水印</string>
+    <string name="watermark_name_logo">Logo 水印</string>
+    <string name="watermark_state_on">开启</string>
+    <string name="watermark_state_off">关闭</string>
+    <string name="watermark_write_failed">写入失败：%1$s</string>
+    <string name="ptz_arrow_up">↑</string>
+    <string name="ptz_arrow_down">↓</string>
+    <string name="ptz_arrow_left">←</string>
+    <string name="ptz_arrow_right">→</string>
+    <string name="ptz_speed_format">速%1$d</string>
+    <string name="ptz_hint_hold">云台：按住转动</string>
+    <string name="ptz_dir_up">上</string>
+    <string name="ptz_dir_down">下</string>
+    <string name="ptz_dir_left">左</string>
+    <string name="ptz_dir_right">右</string>
+    <string name="ptz_starting">云台：启动向%1$s…</string>
+    <string name="ptz_moving">云台：向%1$s转动中</string>
+    <string name="ptz_stopped">云台已停止（%1$s）</string>
+    <string name="ptz_failed_short">云台异常，请重试</string>
+    <string name="ptz_stopping_short">正在停止云台</string>
+    <string name="ptz_reason_release">松开</string>
+    <string name="ptz_reason_timeout">达 5 秒上限</string>
+    <string name="ptz_reason_leave">离开预览</string>
+    <string name="ptz_failed">云台异常：%1$s</string>
+    <string name="recording_engine_vlc">使用 VLC 兼容录像（备用）</string>
+    <string name="recording_engine_summary">关闭：硬解预览 + 硬解直录（同一路 RTSP，推荐）；开启：硬解预览 + VLC 兼容录像（第二路 RTSP 连接）。</string>
+
+    <!-- 错误信息 -->
+    <string name="error_scan_first">请先扫描网络以获取相机 IP</string>
+    <string name="error_no_interface">未找到网络共享接口，请先开启网络共享。</string>
+    <string name="error_no_subnet">无法确定网络子网。</string>
+    <string name="error_tethering_check_settings">请检查网线连接，并在系统设置中开启 USB 或以太网网络共享后刷新。</string>
+    <string name="error_no_devices">网络中没有发现设备，请确认相机已连接。</string>
+    <string name="error_scan_exception">扫描失败：%s</string>
+    <string name="error_title_connection">连接错误</string>
+    <string name="error_title_permission">权限错误</string>
+    <string name="error_dns_resolution">DNS 解析失败：%1$s</string>
+    <string name="error_network_io">网络 I/O 错误：%1$s</string>
+    <string name="error_permission_denied">缺少必要权限：%1$s</string>
+    <string name="error_detail_unknown">未知</string>
+    <string name="error_no_target_ip">未检测到目标 IP，请先扫描网络。</string>
+    <string name="error_udp_port_busy">UDP 端口 %1$d 正被 RTSP 服务器占用，请先停止服务器再打开预览。</string>
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="about_tab_title">关于</string>
+    <string name="settings_menu">打开设置</string>
+
+    <string name="camera_input_section_title">相机输入</string>
+    <string name="input_protocol_rtsp">RTSP</string>
+    <string name="input_protocol_udp">裸 UDP</string>
+    <string name="camera_rtsp_port_label">端口</string>
+    <string name="camera_rtsp_path_label">路径</string>
+    <string name="camera_rtsp_path_hint">/live</string>
+    <string name="camera_rtsp_path_custom_label">自定义路径</string>
+    <string name="camera_rtsp_path_custom_option">自定义…</string>
+    <string name="camera_username_label">用户名</string>
+    <string name="camera_password_label">密码</string>
+    <string name="camera_credentials_info">多数 IP 相机访问 RTSP 流需要账号密码；若相机允许匿名访问可留空。</string>
+    <string name="secure_storage_unavailable">本机安全存储不可用，已禁用相机凭据保存。</string>
+    <string name="camera_input_udp_info">相机将向本机配置的端口推送 UDP 视频。</string>
+
+    <string name="stream_port_label">UDP 视频端口</string>
+
+    <string name="rtsp_section_title">RTSP 服务器</string>
+    <string name="rtsp_enable_label">启用 RTSP 服务器</string>
+    <string name="rtsp_enable_description">通过带令牌保护的 RTSP 共享视频</string>
+    <string name="rtsp_port_label">RTSP 端口</string>
+    <string name="rtsp_port_hint">8554</string>
+    <string name="rtsp_regenerate_token">重新生成令牌</string>
+    <string name="rtsp_token_regenerated">已生成新令牌，请使用新地址更新客户端。</string>
+    <string name="rtsp_disabled">设置中未启用 RTSP 服务器</string>
+    <string name="rtsp_error">RTSP 服务器启动失败：%s</string>
+    <string name="rtsp_url_label">RTSP 地址：</string>
+    <string name="rtsp_url_copied">RTSP 地址已复制到剪贴板</string>
+    <string name="rtsp_via_network">通过 %1$s 共享</string>
+    <string name="rtsp_network_changed">网络已变化，请重启服务器以更新地址</string>
+    <string name="network_label_vpn">VPN</string>
+    <string name="network_label_vpn_named">%1$s（VPN）</string>
+    <string name="network_label_wifi">Wi-Fi</string>
+    <string name="network_label_ethernet">以太网</string>
+    <string name="qr_show_stream">显示视频流二维码</string>
+    <string name="qr_dialog_title">扫码观看视频流</string>
+    <string name="qr_dialog_hint">用另一台手机扫码，在 VLC 中打开视频流。</string>
+    <string name="rtsp_connect_first">请先连接相机</string>
+    <string name="rtsp_not_streaming">未推流</string>
+
+    <string name="rtsp_server_title">RTSP 服务器</string>
+    <string name="rtsp_server_description">通过带令牌保护的 RTSP 共享视频</string>
+    <string name="launch_rtsp">启动\n服务器</string>
+    <string name="stop_rtsp">停止\n服务器</string>
+    <string name="rtsp_url_not_available">请在设置中启用</string>
+    <string name="rtsp_credentials_label">令牌：</string>
+    <string name="rtsp_auth_configured">已启用</string>
+    <string name="rtsp_auth_not_configured">未设置</string>
+    <string name="rtsp_auth_active">已启用</string>
+    <string name="rtsp_uptime_label">运行时间：</string>
+    <string name="rtsp_uptime_default">--:--</string>
+    <string name="rtsp_bandwidth_label">带宽：</string>
+    <string name="rtsp_bandwidth_default">-- kb/s</string>
+
+    <string name="rtsp_notification_channel_name">RTSP 服务器</string>
+    <string name="rtsp_notification_channel_description">RTSP 服务器运行时显示</string>
+    <string name="rtsp_notification_title">RTSP 服务器运行中</string>
+    <string name="rtsp_notification_stop">停止</string>
+
+    <string name="about_app_version">版本 %s</string>
+    <string name="about_license_title">许可证</string>
+    <string name="about_license_type">GPL 许可证</string>
+    <string name="about_view_licenses">查看开源许可证</string>
+    <string name="about_eula_title">使用条款</string>
+    <string name="about_eula_text">本软件采用 GNU 通用公共许可证第 3.0 版（GPL）授权。获取本软件的用户有权在相同许可证下获得源代码。本软件按“现状”提供，不附带任何形式的担保，使用风险自负。使用本应用即表示您同意遵守有关网络连接和数据传输的所有适用法律法规。</string>
+    <string name="about_copyright">© 2026 PocketStream 贡献者</string>
+</resources>

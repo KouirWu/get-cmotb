@@ -1,0 +1,126 @@
+{
+    "captured_at":  "2026-12-29T23:11:38.5258352+08:00",
+    "addresses":  [
+                      {
+                          "InterfaceAlias":  "以太网 4",
+                          "InterfaceIndex":  23,
+                          "IPAddress":  "169.254.60.175",
+                          "PrefixLength":  16,
+                          "AddressState":  1
+                      },
+                      {
+                          "InterfaceAlias":  "WLAN 4",
+                          "InterfaceIndex":  13,
+                          "IPAddress":  "169.254.150.103",
+                          "PrefixLength":  16,
+                          "AddressState":  1
+                      },
+                      {
+                          "InterfaceAlias":  "WLAN 3",
+                          "InterfaceIndex":  9,
+                          "IPAddress":  "169.254.12.75",
+                          "PrefixLength":  16,
+                          "AddressState":  1
+                      },
+                      {
+                          "InterfaceAlias":  "蓝牙网络连接",
+                          "InterfaceIndex":  15,
+                          "IPAddress":  "169.254.200.33",
+                          "PrefixLength":  16,
+                          "AddressState":  1
+                      },
+                      {
+                          "InterfaceAlias":  "WLAN",
+                          "InterfaceIndex":  10,
+                          "IPAddress":  "10.19.18.119",
+                          "PrefixLength":  16,
+                          "AddressState":  4
+                      },
+                      {
+                          "InterfaceAlias":  "Tailscale",
+                          "InterfaceIndex":  35,
+                          "IPAddress":  "100.80.56.65",
+                          "PrefixLength":  32,
+                          "AddressState":  4
+                      },
+                      {
+                          "InterfaceAlias":  "以太网",
+                          "InterfaceIndex":  8,
+                          "IPAddress":  "192.168.1.100",
+                          "PrefixLength":  24,
+                          "AddressState":  4
+                      },
+                      {
+                          "InterfaceAlias":  "Loopback Pseudo-Interface 1",
+                          "InterfaceIndex":  1,
+                          "IPAddress":  "127.0.0.1",
+                          "PrefixLength":  8,
+                          "AddressState":  4
+                      }
+                  ],
+    "routes":  [
+                   {
+                       "InterfaceAlias":  "以太网",
+                       "DestinationPrefix":  "192.168.1.0/24",
+                       "NextHop":  "0.0.0.0",
+                       "RouteMetric":  256
+                   },
+                   {
+                       "InterfaceAlias":  "WLAN",
+                       "DestinationPrefix":  "0.0.0.0/0",
+                       "NextHop":  "10.19.0.1",
+                       "RouteMetric":  0
+                   }
+               ],
+    "adapters":  [
+                     {
+                         "Name":  "以太网 4",
+                         "InterfaceDescription":  "TAP-Windows Adapter V9",
+                         "Status":  "Disconnected",
+                         "LinkSpeed":  "100 Mbps",
+                         "MacAddress":  "<redacted>"
+                     },
+                     {
+                         "Name":  "WLAN 2",
+                         "InterfaceDescription":  "MediaTek Wi-Fi 7 MT7925 Wireless LAN Card",
+                         "Status":  "Not Present",
+                         "LinkSpeed":  "0 bps",
+                         "MacAddress":  ""
+                     },
+                     {
+                         "Name":  "WLAN 5",
+                         "InterfaceDescription":  "MediaTek Wi-Fi 7 MT7925 Wireless LAN Card",
+                         "Status":  "Not Present",
+                         "LinkSpeed":  "0 bps",
+                         "MacAddress":  ""
+                     },
+                     {
+                         "Name":  "蓝牙网络连接",
+                         "InterfaceDescription":  "Bluetooth Device (Personal Area Network)",
+                         "Status":  "Disconnected",
+                         "LinkSpeed":  "3 Mbps",
+                         "MacAddress":  "<redacted>"
+                     },
+                     {
+                         "Name":  "WLAN",
+                         "InterfaceDescription":  "MediaTek Wi-Fi 7 MT7925 Wireless LAN Card",
+                         "Status":  "Up",
+                         "LinkSpeed":  "573.5 Mbps",
+                         "MacAddress":  "<redacted>"
+                     },
+                     {
+                         "Name":  "以太网",
+                         "InterfaceDescription":  "Realtek PCIe GbE Family Controller",
+                         "Status":  "Up",
+                         "LinkSpeed":  "100 Mbps",
+                         "MacAddress":  "<redacted>"
+                     },
+                     {
+                         "Name":  "Tailscale",
+                         "InterfaceDescription":  "Tailscale Tunnel",
+                         "Status":  "Up",
+                         "LinkSpeed":  "100 Gbps",
+                         "MacAddress":  ""
+                     }
+                 ]
+}

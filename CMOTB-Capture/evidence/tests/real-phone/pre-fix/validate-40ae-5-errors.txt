@@ -1,0 +1,16 @@
+﻿CMOTB Capture dataset validation  (schema 1.0, validator 1.0.0)
+target: E:\RGBT摄像\.toolchain\phone-run1
+kind:   dataset
+
+[FAIL] CM_000001  (5 error(s), 0 warning(s))
+  ERROR [E_FIELD_TYPE] (metadata.json) metadata.json 字段 target_category 类型错误（期望 str，实际 NoneType）
+  ERROR [E_FIELD_TYPE] (metadata.json) metadata.json 字段 scene_type 类型错误（期望 str，实际 NoneType）
+  ERROR [E_FIELD_TYPE] (metadata.json) metadata.json 字段 lighting_environment 类型错误（期望 str，实际 NoneType）
+  ERROR [E_EVENT_COMMAND_FRAME_MISMATCH] (switch_events.json) events[0] video_relative_command_s=5.270000 与 timestamps.csv 中 frame 79 的 relative_timestamp=5.266667 不一致
+  ERROR [E_EVENT_COMMAND_FRAME_MISMATCH] (switch_events.json) events[2] video_relative_command_s=7.930000 与 timestamps.csv 中 frame 119 的 relative_timestamp=7.933333 不一致
+
+dataset_index.csv: OK (1 data row(s), 0 diff(s))
+
+summary: 1 sequence(s), 0 valid; 5 error(s), 0 warning(s)
+strict mode: warnings also fail validation
+RESULT: INVALID

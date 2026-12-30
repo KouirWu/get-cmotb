@@ -1,0 +1,71 @@
+{
+  "recording": "stream.mkv",
+  "camera_model": "CS-C6CN-3B2WFR",
+  "firmware": "V5.2.7 build 200109",
+  "test_method": "EZVIZ Studio 2.25.0.0 local advanced configuration, one persistent RTSP connection",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "nominal_fps": 14.985014985014985,
+  "independent_decoded_frames": 1252,
+  "identical_adjacent_luma_buffers": 0,
+  "max_relative_pts_difference_after_remux_ms": 0.622222222233404,
+  "events": [
+    {
+      "mode": "Night",
+      "ui_marker_after_record_start_s": 39.601307999997516,
+      "first_bw_or_color_frame_1based": 622,
+      "frame_received_after_record_start_s": 41.515999999995984,
+      "frame_original_pts_s": 45.559666666666665,
+      "approx_marker_to_color_change_s": 1.9146919999984675,
+      "max_pts_gap_in_first_6s_after_marker_ms": 133.4888888888912
+    },
+    {
+      "mode": "Day",
+      "ui_marker_after_record_start_s": 59.146116700001585,
+      "first_bw_or_color_frame_1based": 1199,
+      "frame_received_after_record_start_s": 80.25,
+      "frame_original_pts_s": 84.24922222222222,
+      "approx_marker_to_color_change_s": 21.103883299998415,
+      "max_pts_gap_in_first_6s_after_marker_ms": 133.42222222222233
+    }
+  ],
+  "double_period_intervals": [
+    {
+      "frame": 4,
+      "arrival_s": 0.26599999999598367,
+      "pts_gap_ms": 133.33333333333286
+    },
+    {
+      "frame": 594,
+      "arrival_s": 39.65699999999924,
+      "pts_gap_ms": 133.4888888888912
+    },
+    {
+      "frame": 745,
+      "arrival_s": 49.79699999999866,
+      "pts_gap_ms": 133.5111111111118
+    },
+    {
+      "frame": 904,
+      "arrival_s": 60.5,
+      "pts_gap_ms": 133.37777777778115
+    },
+    {
+      "frame": 964,
+      "arrival_s": 64.54699999999866,
+      "pts_gap_ms": 133.42222222222233
+    }
+  ],
+  "source_pts_span_s": 83.78259999999999,
+  "received_duration_s": 83.828,
+  "decode_errors": 0,
+  "max_arrival_gap_s": 0.31300000000192085,
+  "original_mode": "Auto",
+  "final_mode_readback": "Auto",
+  "mechanical_click_observation": "not observed by operator",
+  "optical_spectral_verification": "not performed",
+  "timing_note": "Markers precede mouse application. Decoder buffering and camera mode/ISP changes affect apparent delay.",
+  "mode_restore_screenshot": "../testReadAuto2.png"
+}

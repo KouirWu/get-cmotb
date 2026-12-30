@@ -1,0 +1,10 @@
+﻿CMOTB Capture dataset validation  (schema 1.0, validator 1.0.0)
+target: E:\RGBT摄像\.toolchain\android-dev\phone-run2\CM_000002
+kind:   sequence
+
+sequence: CM_000002
+
+summary: 1 sequence(s), 1 valid; 0 error(s), 0 warning(s)
+strict mode: warnings also fail validation
+RESULT: VALID
+

@@ -1,0 +1,31 @@
+{
+  "tool": "CMOTB-Capture-RTSP-Probe/1.0",
+  "scope": "read-only RTSP-over-TCP transport and auth probe",
+  "host": "169.254.31.179",
+  "port": 554,
+  "path": "/h264_stream",
+  "authenticated": false,
+  "steps": [
+    {
+      "step": "tcp_connect",
+      "ok": true
+    },
+    {
+      "step": "options",
+      "status": 200,
+      "public": "OPTIONS, DESCRIBE, PLAY, PAUSE, SETUP, TEARDOWN, SET_PARAMETER, GET_PARAMETER"
+    },
+    {
+      "step": "describe",
+      "status": 401,
+      "authenticated": false
+    }
+  ],
+  "success": false,
+  "options_status": 200,
+  "public_methods": "OPTIONS, DESCRIBE, PLAY, PAUSE, SETUP, TEARDOWN, SET_PARAMETER, GET_PARAMETER",
+  "describe_status": 401,
+  "error": "authentication required or failed",
+  "elapsed_s": 0.054,
+  "finished_at_utc": "2026-12-29T15:22:06Z"
+}

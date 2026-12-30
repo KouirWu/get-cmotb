@@ -1,0 +1,11 @@
+--------- beginning of main
+12-30 13:45:51.484 30841 30841 I FullscreenVideoActivity: Recording started: PS_Recording_20261230_134551.mp4
+12-30 13:45:51.914 30841 30841 I FullscreenVideoActivity: LibVLC: Fullscreen stream ready
+12-30 13:45:55.560 30841 30841 I FullscreenVideoActivity: EZVIZ modality request RGB (mode=0) host=192.168.127.203
+12-30 13:45:56.203 30841 30841 I FullscreenVideoActivity: EZVIZ modality RGB verified by read-back: mode=0
+12-30 13:46:01.963 30841 30841 I FullscreenVideoActivity: EZVIZ modality request NIR (mode=1) host=192.168.127.203
+12-30 13:46:02.639 30841 30841 I FullscreenVideoActivity: EZVIZ modality NIR verified by read-back: mode=1
+12-30 13:46:10.056 30841 30841 I FullscreenVideoActivity: EZVIZ modality request AUTO (mode=2) host=192.168.127.203
+12-30 13:46:10.704 30841 30841 I FullscreenVideoActivity: EZVIZ modality AUTO verified by read-back: mode=2
+12-30 13:46:18.610 30841 30841 I FullscreenVideoActivity: LibVLC: Fullscreen stream ready
+12-30 13:46:18.763 30841 31693 I MediaSaver: Saved video/mp4: PS_Recording_20261230_134551.mp4

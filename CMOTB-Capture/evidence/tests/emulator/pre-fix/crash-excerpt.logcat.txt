@@ -1,0 +1,57 @@
+﻿--------- beginning of main
+12-29 23:52:04.364 D/ProcessState( 5039): Binder ioctl to enable oneway spam detection failed: Invalid argument
+12-29 23:52:04.402 D/CompatibilityChangeReporter( 3480): Compat change id reported: 160794467; UID 10048; state: ENABLED
+12-29 23:52:04.564 D/MPEG4Writer( 3480): PreAllocation enabled
+12-29 23:52:04.565 D/MPEG4Writer( 3480): fpathconf _PC_FILESIZEBITS:64
+12-29 23:52:04.565 D/MPEG4Writer( 3480): File size limit set to 4503599627370495 bytes implicitly
+12-29 23:52:04.565 D/MPEG4Writer( 3480): MP4WtrCtrlHlpLooper Started
+12-29 23:52:04.565 I/MPEG4Writer( 3480): limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+12-29 23:52:04.567 I/MPEG4Writer( 3480): setStartTimestampUs: 0
+12-29 23:52:04.567 I/MPEG4Writer( 3480): Earliest track starting time: 0
+--------- beginning of system
+
+--------- beginning of crash
+12-29 23:52:22.907 E/AndroidRuntime( 3480): FATAL EXCEPTION: main
+12-29 23:52:22.907 E/AndroidRuntime( 3480): Process: org.cmotb.capture, PID: 3480
+12-29 23:52:22.907 E/AndroidRuntime( 3480): java.util.ConcurrentModificationException
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at java.util.AbstractList$Itr.checkForComodification(AbstractList.java:399)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at java.util.AbstractList$Itr.next(AbstractList.java:368)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at org.cmotb.capture.streaming.RateWindow.kbps(CaptureState.kt:123)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at org.cmotb.capture.streaming.CaptureEngine.tick(CaptureEngine.kt:385)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at org.cmotb.capture.streaming.CaptureEngine$1.invokeSuspend(CaptureEngine.kt:120)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.DispatchedTaskKt.resume(DispatchedTask.kt:221)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.DispatchedTaskKt.dispatch(DispatchedTask.kt:154)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.CancellableContinuationImpl.dispatchResume(CancellableContinuationImpl.kt:470)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core(CancellableContinuationImpl.kt:504)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.CancellableContinuationImpl.resumeImpl$kotlinx_coroutines_core$default(CancellableContinuationImpl.kt:493)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.CancellableContinuationImpl.resumeUndispatched(CancellableContinuationImpl.kt:596)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at kotlinx.coroutines.android.HandlerContext$scheduleResumeAfterDelay$$inlined$Runnable$1.run(Runnable.kt:14)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at android.os.Handler.handleCallback(Handler.java:938)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at android.os.Looper.loopOnce(Looper.java:201)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at android.os.Looper.loop(Looper.java:288)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at android.app.ActivityThread.main(ActivityThread.java:8085)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at java.lang.reflect.Method.invoke(Native Method)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:571)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1091)
+12-29 23:52:22.907 E/AndroidRuntime( 3480): 	Suppressed: kotlinx.coroutines.internal.DiagnosticCoroutineContextException: [StandaloneCoroutine{Cancelling}@5709dd9, Dispatchers.Main.immediate]
+12-29 23:52:22.908 W/ActivityTaskManager( 1309):   Force finishing activity org.cmotb.capture/.MainActivity
+12-29 23:52:22.908 I/DropBoxManagerService( 1309): add tag=data_app_crash isTagEnabled=true flags=0x2
+12-29 23:52:22.910 D/RecentTaskMonitor( 1309): onTaskFocusChanged [FALSE] 70
+12-29 23:52:22.910 D/RecentTaskMonitor( 1309): onTaskFocusChanged [TRUE] 2 ignoreTFC false
+12-29 23:52:22.911 D/gralloc_x86( 1152): gralloc_alloc: Creating ashmem region of size 3690496
+12-29 23:52:22.911 I/Binder:1309_4( 1309): type=1400 audit(0.0:5197): avc: denied { read write } for name="vaddress" dev="tmpfs" ino=12992 scontext=u:r:system_server:s0 tcontext=u:object_r:device:s0 tclass=chr_file permissive=1
+12-29 23:52:22.911 I/Binder:1309_4( 1309): type=1400 audit(0.0:5198): avc: denied { open } for path="/dev/vaddress" dev="tmpfs" ino=12992 scontext=u:r:system_server:s0 tcontext=u:object_r:device:s0 tclass=chr_file permissive=1
+12-29 23:52:22.911 I/Binder:1309_4( 1309): type=1400 audit(0.0:5199): avc: denied { map } for path="/dev/vaddress" dev="tmpfs" ino=12992 scontext=u:r:system_server:s0 tcontext=u:object_r:device:s0 tclass=chr_file permissive=1
+12-29 23:52:22.923 D/system_server( 1309): Features: 0 0 0
+12-29 23:52:22.923 E/system_server( 1309): vulkan version is 4211039
+12-29 23:52:22.934 D/DropboxReceiver( 1462): dropbox tag: data_app_crash
+12-29 23:52:22.934 I/Process ( 3480): Sending signal. PID: 3480 SIG: 9
+12-29 23:52:22.934 D/DropboxReceiver( 1462): dropbox time: 1798559542909
+12-29 23:52:22.935 D/DropboxReceiver( 1462): dropbox gz file  /data/system/dropbox/data_app_crash@1798559542909.txt.gz not exist
+12-29 23:52:22.935 D/DropboxReceiver( 1462): dropbox file: /data/system/dropbox/data_app_crash@1798559542909.txt is to be tracked
+12-29 23:52:22.935 D/DropboxReceiver( 1462): Last Crash Time: 0 Current Crash Time: 1798559542909
+12-29 23:52:22.935 D/DropboxReceiver( 1462): shortTimeMultiException: false
+12-29 23:52:22.935 D/DropboxReceiver( 1462): run: packageName = org.cmotb.capture   
+12-29 23:52:22.935 I/pool-2-thread-1( 1462): type=1400 audit(0.0:5200): avc: denied { search } for name="dropbox" dev="sdc3" ino=4849667 scontext=u:r:system_app:s0 tcontext=u:object_r:dropbox_data_file:s0 tclass=dir permissive=1

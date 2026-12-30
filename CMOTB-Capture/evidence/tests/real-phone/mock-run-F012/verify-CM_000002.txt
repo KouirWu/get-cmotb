@@ -1,0 +1,8 @@
+﻿CMOTB Capture decode-level verification  (verify_dataset 1.0.0)
+path: E:\RGBT摄像\.toolchain\android-dev\phone-run2\CM_000002
+[OK] CM_000002
+  decoded frames=280  duration=18.666667s  avg_fps=15.0  decode_errors=0  frozen_frames=0  pts_gaps=0
+  probe: 320x180 h264  container_frames=280  ffprobe_read_frames=280
+
+RESULT: PASS (errors=0, warnings=0)
+

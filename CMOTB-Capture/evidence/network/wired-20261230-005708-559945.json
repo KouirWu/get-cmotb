@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-29T16:56:53.509621+00:00",
+  "sadp": {
+    "DeviceDescription": "CS-C6CN-3B2WFR",
+    "CommandPort": "8000",
+    "IPv4Address": "169.254.18.115",
+    "IPv4SubnetMask": "255.255.0.0",
+    "DHCP": "true",
+    "SoftwareVersion": "V5.2.7build 200109",
+    "Activated": "true"
+  },
+  "source": "169.254.18.114",
+  "services": {
+    "554": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    },
+    "8000": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    },
+    "80": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    },
+    "443": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    },
+    "8899": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    },
+    "2020": {
+      "tcp": "unknown",
+      "error": "TimeoutError"
+    }
+  }
+}

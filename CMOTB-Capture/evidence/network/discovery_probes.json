@@ -1,0 +1,141 @@
+{
+  "host": "169.254.31.179",
+  "interface_ip": "169.254.31.178",
+  "started_at_utc": "2026-12-29T15:22:16.712918+00:00",
+  "probes": [
+    {
+      "protocol": "Hikvision SADP (XML over UDP)",
+      "port": 37020,
+      "started_at_utc": "2026-12-29T15:22:16.712918+00:00",
+      "request_uuid": "0A646397-B3A3-4A61-9533-724682D9415C",
+      "request": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><Probe><Uuid>0A646397-B3A3-4A61-9533-724682D9415C</Uuid><Types>inquiry</Types></Probe>",
+      "sent_to": [
+        "239.255.255.250:37020",
+        "169.254.31.255:37020",
+        "169.254.31.179:37020"
+      ],
+      "raw_reply_count": 1,
+      "replies": [
+        {
+          "from": "169.254.31.179:37020",
+          "bytes": 948,
+          "sha256": "3b697058fa5ebddddd3bdd0a21021c8757e7b6313389da1b34069042520065b7",
+          "parsed_probe_matches": [
+            {
+              "Uuid": "0A646397-B3A3-4A61-9533-724682D9415C",
+              "Types": "inquiry",
+              "DeviceType": "140004",
+              "DeviceDescription": "CS-C6CN-3B2WFR",
+              "DeviceSN": "<redacted len=37>",
+              "CommandPort": "8000",
+              "HttpPort": "80",
+              "MAC": "<redacted len=17>",
+              "IPv4Address": "169.254.31.179",
+              "IPv4SubnetMask": "255.255.0.0",
+              "IPv4Gateway": "0.0.0.0",
+              "DHCP": "true",
+              "AnalogChannelNum": "0",
+              "DigitalChannelNum": "1",
+              "SoftwareVersion": "V5.2.7build 200109",
+              "DSPVersion": "V7.0 build 190321",
+              "BootTime": "1970-01-01 00:30:25",
+              "OEMInfo": "N/A",
+              "EZVIZCode": "true",
+              "Activated": "true",
+              "ResetAbility": "false",
+              "PasswordResetAbility": "true",
+              "PasswordResetModeSecond": "true"
+            }
+          ],
+          "sanitized_text": "<?xml version=\"1.0\" encoding=\"UTF-8\" ?>\n<ProbeMatch>\n<Uuid>0A646397-B3A3-4A61-9533-724682D9415C</Uuid>\n<Types>inquiry</Types>\n<DeviceType>140004</DeviceType>\n<DeviceDescription>CS-C6CN-3B2WFR</DeviceDescription>\n<DeviceSN><redacted><redacted></DeviceSN>\n<CommandPort>8000</CommandPort>\n<HttpPort>80</HttpPort>\n<MAC><redacted><redacted></MAC>\n<IPv4Address>169.254.31.179</IPv4Address>\n<IPv4SubnetMask>255.255.0.0</IPv4SubnetMask>\n<IPv4Gateway>0.0.0.0</IPv4Gateway>\n<DHCP>true</DHCP>\n<AnalogChannelNum>0</AnalogChannelNum>\n<DigitalChannelNum>1</DigitalChannelNum>\n<SoftwareVersion>V5.2.7build 200109</SoftwareVersion>\n<DSPVersion>V7.0 build 190321</DSPVersion>\n<BootTime>1970-01-01 00:30:25</BootTime>\n<OEMInfo>N/A</OEMInfo>\n<EZVIZCode>true</EZVIZCode>\n<Activated>true</Activated>\n<ResetAbility>false</ResetAbility>\n<PasswordResetAbility>true</PasswordResetAbility>\n<PasswordResetModeSecond>true</PasswordResetModeSecond>\n</ProbeMatch>\n"
+        }
+      ],
+      "completed_at_utc": "2026-12-29T15:22:20.726040+00:00",
+      "sensitive_values_collected": 4
+    },
+    {
+      "protocol": "SSDP/UPnP M-SEARCH",
+      "port": 1900,
+      "started_at_utc": "2026-12-29T15:22:20.726040+00:00",
+      "request": "M-SEARCH * HTTP/1.1\r\nHOST: 239.255.255.250:1900\r\nMAN: \"ssdp:discover\"\r\nMX: 2\r\nST: ssdp:all\r\nUSER-AGENT: CMOTB-readonly-probe/1.0\r\n\r\n",
+      "sent_to": [
+        "239.255.255.250:1900",
+        "169.254.31.179:1900"
+      ],
+      "reply_count": 0,
+      "replies": [],
+      "description_fetches": [],
+      "completed_at_utc": "2026-12-29T15:22:23.727340+00:00"
+    },
+    {
+      "protocol": "mDNS (DNS-SD PTR, QU unicast)",
+      "port": 5353,
+      "started_at_utc": "2026-12-29T15:22:23.727340+00:00",
+      "note": "QU bit set; multicast-only replies may not be observed by an ephemeral-port socket.",
+      "queries": [
+        {
+          "name": "_services._dns-sd._udp.local",
+          "qtype": "PTR",
+          "bytes": 46
+        },
+        {
+          "name": "_rtsp._tcp.local",
+          "qtype": "PTR",
+          "bytes": 34
+        },
+        {
+          "name": "_onvif._tcp.local",
+          "qtype": "PTR",
+          "bytes": 35
+        },
+        {
+          "name": "_http._tcp.local",
+          "qtype": "PTR",
+          "bytes": 34
+        }
+      ],
+      "reply_count": 1,
+      "replies": [
+        {
+          "from": "169.254.31.179:5353",
+          "bytes": 72,
+          "sha256": "546ea2595e982b83e70f597f5dee25019c7e3acac4bbb069b6100e7014c58889",
+          "parsed": {
+            "answers": [
+              {
+                "name": "_services._dns-sd._udp.local",
+                "type": 12,
+                "ttl": 10,
+                "ptr": "_smart._tcp.local"
+              }
+            ],
+            "authorities": [],
+            "id": 28672,
+            "flags": "0x8400",
+            "qd": 1,
+            "an": 1,
+            "ns": 0,
+            "ar": 0
+          }
+        }
+      ],
+      "completed_at_utc": "2026-12-29T15:22:27.240056+00:00"
+    },
+    {
+      "protocol": "WS-Discovery (SOAP Probe for NetworkVideoTransmitter)",
+      "port": 3702,
+      "started_at_utc": "2026-12-29T15:22:27.240056+00:00",
+      "message_id": "uuid:cbec7926-bbe2-457e-9472-d2a0a9b4dcc2",
+      "request": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<e:Envelope xmlns:e=\"http://www.w3.org/2003/05/soap-envelope\" xmlns:w=\"http://schemas.xmlsoap.org/ws/2004/08/addressing\" xmlns:d=\"http://schemas.xmlsoap.org/ws/2005/04/discovery\" xmlns:dn=\"http://www.onvif.org/ver10/network/wsdl\">\n<e:Header><w:MessageID>uuid:cbec7926-bbe2-457e-9472-d2a0a9b4dcc2</w:MessageID><w:To e:mustUnderstand=\"true\">urn:schemas-xmlsoap-org:ws:2005:04:discovery</w:To><w:Action e:mustUnderstand=\"true\">http://schemas.xmlsoap.org/ws/2005/04/discovery/Probe</w:Action></e:Header>\n<e:Body><d:Probe><d:Types>dn:NetworkVideoTransmitter</d:Types></d:Probe></e:Body>\n</e:Envelope>",
+      "sent_to": [
+        "239.255.255.250:3702",
+        "169.254.31.179:3702"
+      ],
+      "reply_count": 0,
+      "replies": [],
+      "completed_at_utc": "2026-12-29T15:22:30.244387+00:00"
+    }
+  ],
+  "completed_at_utc": "2026-12-29T15:22:30.244387+00:00",
+  "sensitive_values_redacted": 4
+}

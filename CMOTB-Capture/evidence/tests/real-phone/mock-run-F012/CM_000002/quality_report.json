@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "sequence_id": "CM_000002",
+  "generated_at_utc": "2026-12-29T16:20:17.986Z",
+  "generator": "cmotb-capture-android",
+  "generator_version": "0.1.0",
+  "verification_level": "on_device_stream_metrics",
+  "total_frames": 280,
+  "actual_average_fps": 15.0,
+  "duration_s": 18.67,
+  "rgb_phase_fps": null,
+  "nir_phase_fps": null,
+  "transition_phase_fps": null,
+  "timestamp_anomalies": 0,
+  "timestamp_anomaly_details": {
+    "pts_gap": 0,
+    "pts_non_monotonic": 0,
+    "pts_duplicate": 0,
+    "receive_gap": 0,
+    "payload_duplicate": 0,
+    "rtp_sequence_gap": 0,
+    "rtp_lost_packet": 0,
+    "stream_discontinuity": 0,
+    "missing_keyframe": 0,
+    "config_changed": 0
+  },
+  "decode_errors": 0,
+  "frozen_frames": null,
+  "suspected_duplicate_frames": 0,
+  "stream_interruptions": 0,
+  "video_timestamp_gaps": [],
+  "recording_integrity": "complete",
+  "recording_integrity_details": {
+    "clean_stop": true,
+    "muxer_errors": 0,
+    "network_lost": false,
+    "storage_error": false,
+    "truncated": false,
+    "recovered_from_partial": false
+  },
+  "modality_switch_command_success_rate": null,
+  "modality_switch_verification": "unverified",
+  "modality_switch_details": {
+    "events": 2,
+    "commands_sent": 0,
+    "commands_ok": 0,
+    "verified_switches": 0,
+    "failed_or_unsent": 2
+  },
+  "notes": [
+    "frozen_frames/decode_errors are not measured by the on-device receiver; run desktop verifier for decoded-frame analysis.",
+    "rgb_phase_fps/nir_phase_fps/transition_phase_fps are null: no verified modality phases exist for this camera.",
+    "modality_switch_command_success_rate is null when commands_sent == 0; no programmatic modality command channel is available.",
+    "Skipped 2 non-IDR access units before the first keyframe (recording starts on the next IDR).",
+    "Recording stopped by operator.",
+    "Programmatic modality control is unavailable on this camera; modality requests are recorded as NOT_SENT_UNSUPPORTED (no command sent) and verified modality stays unknown.",
+    "TEST ONLY: connection used the debug-only non-Ethernet fallback; not a validated Ethernet capture."
+  ]
+}

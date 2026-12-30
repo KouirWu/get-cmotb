@@ -1,0 +1,43 @@
+{
+  "host": "169.254.31.179",
+  "method": "TCP connect() only; no application bytes sent",
+  "ports_tested": "1-65535 inclusive",
+  "workers": 256,
+  "per_port_timeout_seconds": 0.45,
+  "started_at_utc": "2026-12-29T15:21:07.767349+00:00",
+  "completed_at_utc": "2026-12-29T15:23:05.054545+00:00",
+  "elapsed_seconds": 117.28,
+  "counts": {
+    "open": 6,
+    "refused": 0,
+    "timeout": 65529,
+    "other": 0
+  },
+  "open_ports": [
+    {
+      "port": 554,
+      "connect_ms": 0.0
+    },
+    {
+      "port": 8000,
+      "connect_ms": 16.0
+    },
+    {
+      "port": 8200,
+      "connect_ms": 16.0
+    },
+    {
+      "port": 9010,
+      "connect_ms": 15.0
+    },
+    {
+      "port": 9020,
+      "connect_ms": 16.0
+    },
+    {
+      "port": 50100,
+      "connect_ms": 0.0
+    }
+  ],
+  "other_error_counts": {}
+}

@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-29T15:52:13.142179+00:00",
+  "sadp": {
+    "DeviceDescription": "CS-C6CN-3B2WFR",
+    "CommandPort": "8000",
+    "IPv4Address": "169.254.31.179",
+    "IPv4SubnetMask": "255.255.0.0",
+    "DHCP": "true",
+    "SoftwareVersion": "V5.2.7build 200109",
+    "Activated": "true"
+  },
+  "source": "169.254.31.178",
+  "services": {
+    "554": {
+      "tcp": "connected",
+      "unauthenticated_describe": 401
+    },
+    "8000": {
+      "tcp": "connected"
+    },
+    "80": {
+      "tcp": "unknown",
+      "error": "ConnectionRefusedError"
+    },
+    "443": {
+      "tcp": "unknown",
+      "error": "ConnectionRefusedError"
+    },
+    "8899": {
+      "tcp": "unknown",
+      "error": "ConnectionRefusedError"
+    },
+    "2020": {
+      "tcp": "unknown",
+      "error": "ConnectionRefusedError"
+    }
+  }
+}

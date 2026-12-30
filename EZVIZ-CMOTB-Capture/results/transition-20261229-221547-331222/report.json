@@ -1,0 +1,21 @@
+{
+  "rtsp_session_count": 1,
+  "elapsed_seconds": 60.094,
+  "packets_written": 898,
+  "packets_skipped_before_start": 60,
+  "decoded_frames": 898,
+  "decode_errors": 0,
+  "corrupt_frames": 0,
+  "missing_pts": 0,
+  "nonincreasing_pts": 0,
+  "median_pts_gap_ms": 66.71111111111117,
+  "max_pts_gap_ms": 134.02222222222093,
+  "pts_gaps_over_2_5_periods": 0,
+  "elapsed_at_last_decoded_frame_seconds": 59.984,
+  "ended_at_time_limit": false,
+  "error": null,
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "saved_file_decoded_frames": 898
+}

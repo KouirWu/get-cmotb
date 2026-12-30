@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">PocketStream</string>
+
+    <!-- Tethering Section -->
+    <string name="tethering_title">TETHERING</string>
+    <string name="tethering_description">Enable USB or Ethernet tethering in Settings, then refresh.</string>
+    <string name="tethering_usb_connected">USB tethering active</string>
+    <string name="tethering_ethernet_connected">Ethernet tethering active</string>
+    <string name="tethering_disconnected">No tethering detected</string>
+    <string name="refresh_app">Refresh app</string>
+
+    <!-- Connection Section (Combined Tethering + Network Discovery) -->
+    <string name="connect_button">CONNECT</string>
+    <string name="connect_idle">Ready to connect</string>
+    <string name="connect_in_progress">Connecting…</string>
+    <string name="connect_success">Device connected</string>
+    <string name="connect_failed">Connection failed</string>
+    <string name="connect_no_devices">No devices found</string>
+
+    <!-- Camera Config Section -->
+    <string name="browser_title">CAMERA CONFIG</string>
+    <string name="browser_description">Log in to system settings browser</string>
+    <string name="start_browser">BROWSER</string>
+    <string name="target_ip_label">Camera IP:</string>
+    <string name="no_target_ip">Not configured</string>
+    <string name="browser_error">Failed to launch browser</string>
+
+    <!-- Video Stream Section -->
+    <string name="video_stream_title">VIDEO STREAM</string>
+    <string name="video_stream_description">Receive UDP video stream on this device</string>
+    <string name="video_stream_description_rtsp">Connect to camera\'s RTSP stream</string>
+    <string name="stream_url_label_rtsp">Source:</string>
+    <string name="stream_url_label_udp">Phone IP:</string>
+    <string name="stream_ip_not_detected">Not detected</string>
+    <string name="launch_stream">STREAM</string>
+    <string name="stream_status">Stream status</string>
+    <string name="record_start">Record</string>
+    <string name="record_stop">Stop</string>
+
+    <string name="ezviz_section_title">EZVIZ LOCAL DAY/NIGHT CONTROL</string>
+    <string name="ezviz_verification_code_label">Device verification code</string>
+    <string name="ezviz_command_port_label">Local SDK port</string>
+    <string name="ezviz_control_info">Used only for local RGB/NIR/AUTO day/night control (port 8000). Stored encrypted; never sent to the cloud.</string>
+    <string name="ezviz_code_required">Set the EZVIZ device verification code in Settings first.</string>
+    <string name="watermark_timestamp_title">Show timestamp watermark (bottom-right)</string>
+    <string name="watermark_timestamp_summary">Camera-drawn date/time; off removes it from preview and recordings</string>
+    <string name="watermark_logo_title">Show EZVIZ logo watermark (top-left)</string>
+    <string name="watermark_logo_summary">Camera-drawn EZVIZ logo; off removes it from preview and recordings</string>
+    <string name="watermark_camera_ip_label">Camera IP</string>
+    <string name="watermark_refresh">Read state</string>
+    <string name="watermark_status_idle">On = watermark visible. Changes are written to the camera and verified by read-back.</string>
+    <string name="watermark_need_code">Enter the EZVIZ verification code above, then tap Read state.</string>
+    <string name="watermark_need_ip">Enter a valid camera IPv4 (or scan/connect on the home page first).</string>
+    <string name="watermark_reading">Reading watermark state from camera…</string>
+    <string name="watermark_synced">Synced with camera (on = watermark shown).</string>
+    <string name="watermark_synced_toast">Watermark state synced</string>
+    <string name="watermark_read_failed">Read failed: %1$s</string>
+    <string name="watermark_writing">Writing to camera and verifying read-back…</string>
+    <string name="watermark_updated">Saved to camera and verified by read-back.</string>
+    <string name="watermark_updated_toast">%1$s %2$s (verified)</string>
+    <string name="watermark_name_timestamp">Timestamp watermark</string>
+    <string name="watermark_name_logo">Logo watermark</string>
+    <string name="watermark_state_on">on</string>
+    <string name="watermark_state_off">off</string>
+    <string name="watermark_write_failed">Write failed: %1$s</string>
+    <string name="ptz_arrow_up">↑</string>
+    <string name="ptz_arrow_down">↓</string>
+    <string name="ptz_arrow_left">←</string>
+    <string name="ptz_arrow_right">→</string>
+    <string name="ptz_speed_format">S%1$d</string>
+    <string name="ptz_hint_hold">PTZ: hold to move</string>
+    <string name="ptz_dir_up">up</string>
+    <string name="ptz_dir_down">down</string>
+    <string name="ptz_dir_left">left</string>
+    <string name="ptz_dir_right">right</string>
+    <string name="ptz_starting">PTZ: starting %1$s…</string>
+    <string name="ptz_moving">PTZ: moving %1$s</string>
+    <string name="ptz_stopped">PTZ stopped (%1$s)</string>
+    <string name="ptz_failed_short">PTZ error, try again</string>
+    <string name="ptz_stopping_short">Stopping PTZ</string>
+    <string name="ptz_reason_release">release</string>
+    <string name="ptz_reason_timeout">5s limit</string>
+    <string name="ptz_reason_leave">leave preview</string>
+    <string name="ptz_failed">PTZ error: %1$s</string>
+    <string name="recording_engine_vlc">Use VLC fallback recording</string>
+    <string name="recording_engine_summary">Off: hardware preview + hardware stream-copy recording (one RTSP connection, recommended). On: hardware preview + headless VLC recording (second RTSP connection).</string>
+    <!-- Error Messages -->
+    <string name="error_scan_first">Please scan network first to detect IP address</string>
+    <string name="error_no_interface">No tethering interface found. Please enable tethering first.</string>
+    <string name="error_no_subnet">Unable to determine network subnet.</string>
+    <string name="error_tethering_check_settings">Check the cable and enable USB or Ethernet tethering in your phone settings, then refresh.</string>
+    <string name="error_no_devices">No devices found on network. Make sure camera is connected.</string>
+    <string name="error_scan_exception">Scan failed: %s</string>
+    <string name="error_title_connection">Connection Error</string>
+    <string name="error_title_permission">Permission Error</string>
+    <string name="error_dns_resolution">DNS resolution failed: %1$s</string>
+    <string name="error_network_io">Network I/O error: %1$s</string>
+    <string name="error_permission_denied">Required permission denied: %1$s</string>
+    <string name="error_detail_unknown">unknown</string>
+    <string name="error_no_target_ip">No target IP detected. Please scan network first.</string>
+    <string name="error_udp_port_busy">UDP port %1$d is in use by the RTSP server. Stop the server before opening Live View.</string>
+    <!-- Settings Drawer -->
+    <string name="settings_title">Settings</string>
+    <string name="about_tab_title">About</string>
+    <string name="settings_menu">Open settings</string>
+
+    <!-- Camera Input Section -->
+    <string name="camera_input_section_title">Camera Input</string>
+    <string name="input_protocol_rtsp">RTSP</string>
+    <string name="input_protocol_udp">Raw UDP</string>
+    <string name="camera_rtsp_port_label">Port</string>
+    <string name="camera_rtsp_path_label">Path</string>
+    <string name="camera_rtsp_path_hint">/live</string>
+    <string name="camera_rtsp_path_custom_label">Custom Path</string>
+    <string name="camera_rtsp_path_custom_option">Custom…</string>
+    <string name="camera_username_label">Username</string>
+    <string name="camera_password_label">Password</string>
+    <string name="camera_credentials_info">Most IP cameras require credentials to access RTSP streams. Leave blank if your camera allows anonymous access.</string>
+    <string name="secure_storage_unavailable">Secure storage is unavailable on this device — camera credential saving is disabled.</string>
+    <string name="camera_input_udp_info">Camera pushes UDP video to this device on the configured port.</string>
+
+    <!-- Stream Port -->
+    <string name="stream_port_label">UDP Stream Port</string>
+
+    <!-- RTSP Server Section -->
+    <string name="rtsp_section_title">RTSP Server</string>
+    <string name="rtsp_enable_label">Enable RTSP Server</string>
+    <string name="rtsp_enable_description">Share stream via token-protected RTSP</string>
+    <string name="rtsp_port_label">RTSP Port</string>
+    <string name="rtsp_port_hint">8554</string>
+    <string name="rtsp_regenerate_token">Regenerate Token</string>
+    <string name="rtsp_token_regenerated">New token generated. Update your clients with the new URL.</string>
+    <!-- RTSP Status -->
+    <string name="rtsp_disabled">RTSP server is disabled in settings</string>
+    <string name="rtsp_error">Failed to start RTSP server: %s</string>
+    <string name="rtsp_url_label">RTSP URL:</string>
+    <string name="rtsp_url_copied">RTSP URL copied to clipboard</string>
+    <string name="rtsp_via_network">Sharing via %1$s</string>
+    <string name="rtsp_network_changed">Network changed — restart the server to update the stream URL</string>
+    <string name="network_label_vpn">VPN</string>
+    <string name="network_label_vpn_named">%1$s (VPN)</string>
+    <string name="network_label_wifi">Wi-Fi</string>
+    <string name="network_label_ethernet">Ethernet</string>
+    <string name="qr_show_stream">Show stream QR code</string>
+    <string name="qr_dialog_title">Scan to View Stream</string>
+    <string name="qr_dialog_hint">Scan with another phone to open the stream in VLC.</string>
+    <string name="rtsp_connect_first">Connect to camera first</string>
+    <string name="rtsp_not_streaming">Not streaming</string>
+
+    <!-- RTSP Server Card (Card 5) -->
+    <string name="rtsp_server_title">RTSP SERVER</string>
+    <string name="rtsp_server_description">Share video stream via token-protected RTSP</string>
+    <string name="launch_rtsp">START\nSERVER</string>
+    <string name="stop_rtsp">STOP\nSERVER</string>
+    <string name="rtsp_url_not_available">Enable in settings</string>
+    <string name="rtsp_credentials_label">Token:</string>
+    <string name="rtsp_auth_configured">Active</string>
+    <string name="rtsp_auth_not_configured">Not set</string>
+    <string name="rtsp_auth_active">Active</string>
+    <string name="rtsp_uptime_label">Uptime:</string>
+    <string name="rtsp_uptime_default">--:--</string>
+    <string name="rtsp_bandwidth_label">Bandwidth:</string>
+    <string name="rtsp_bandwidth_default">-- kb/s</string>
+
+    <!-- RTSP Notification -->
+    <string name="rtsp_notification_channel_name">RTSP Server</string>
+    <string name="rtsp_notification_channel_description">Shows when RTSP server is running</string>
+    <string name="rtsp_notification_title">RTSP Server Active</string>
+    <string name="rtsp_notification_stop">Stop</string>
+
+    <!-- About Section -->
+    <string name="about_app_version">Version %s</string>
+    <string name="about_license_title">License</string>
+    <string name="about_license_type">GPL License</string>
+    <string name="about_view_licenses">View Open Source Licenses</string>
+    <string name="about_eula_title">Terms of Use</string>
+    <string name="about_eula_text">This software is licensed under the GNU General Public License v3.0 (GPL). Source code must be made available to recipients of the software under the same license. This software is provided \"as is\" without warranty of any kind. Use at your own risk. By using this app, you agree to comply with all applicable laws and regulations regarding network connectivity and data transmission.</string>
+    <string name="about_copyright">© 2026 PocketStream Contributors</string>
+</resources>

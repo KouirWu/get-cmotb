@@ -1,0 +1,53 @@
+{
+  "actions": [
+    {
+      "t_request": 6.206,
+      "t_done": 6.987,
+      "label": "force_day_1",
+      "target_mode": 0,
+      "readback_mode": 0,
+      "readback_ok": true,
+      "error": null
+    },
+    {
+      "t_request": 20.987,
+      "t_done": 21.769,
+      "label": "force_night",
+      "target_mode": 1,
+      "readback_mode": 1,
+      "readback_ok": true,
+      "error": null
+    },
+    {
+      "t_request": 33.77,
+      "t_done": 34.465,
+      "label": "force_day_2",
+      "target_mode": 0,
+      "readback_mode": 0,
+      "readback_ok": true,
+      "error": null
+    },
+    {
+      "t_request": 40.967,
+      "t_done": 41.587,
+      "label": "restore_auto",
+      "target_mode": 2,
+      "readback_mode": 2,
+      "readback_ok": true,
+      "error": null
+    }
+  ],
+  "reads": [
+    {
+      "t": 50.767,
+      "label": "final",
+      "mode": 2,
+      "sha": "2890821489b589b8"
+    }
+  ],
+  "baseline_mode": 2,
+  "recording_stop_t": 50.768,
+  "ffmpeg_returncode": 0,
+  "final_mode": 2,
+  "final_record_equals_baseline": true
+}

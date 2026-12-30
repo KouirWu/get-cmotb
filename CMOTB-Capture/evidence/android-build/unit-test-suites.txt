@@ -1,0 +1,21 @@
+﻿CMOTB Capture JVM unit tests — F012 (2026-12-30 00:19, schema-fix-build.log, BUILD SUCCESSFUL in 38s)
+suites=18 tests=230 failures=0 errors=0 skipped=0
+
+org.cmotb.capture.camera.CameraControllerTest | tests=5 failures=0 errors=0 skipped=0 time=0.133s
+org.cmotb.capture.connection.DiscoveryTest | tests=10 failures=0 errors=0 skipped=0 time=0.019s
+org.cmotb.capture.core.RedactorTimeTest | tests=10 failures=0 errors=0 skipped=0 time=0.009s
+org.cmotb.capture.dataset.CsvTest | tests=16 failures=0 errors=0 skipped=0 time=0.009s
+org.cmotb.capture.dataset.DatasetStoreTest | tests=16 failures=0 errors=0 skipped=0 time=0.204s
+org.cmotb.capture.dataset.SchemaFixesTest | tests=11 failures=0 errors=0 skipped=0 time=0.118s
+org.cmotb.capture.modality.AutoSwitchPlanTest | tests=18 failures=0 errors=0 skipped=0 time=0.014s
+org.cmotb.capture.protocol.AccessUnitAssemblerTest | tests=15 failures=0 errors=0 skipped=0 time=0.01s
+org.cmotb.capture.protocol.H264DepacketizerTest | tests=16 failures=0 errors=0 skipped=0 time=0.004s
+org.cmotb.capture.protocol.H265DepacketizerTest | tests=14 failures=0 errors=0 skipped=0 time=0.003s
+org.cmotb.capture.protocol.RtpTest | tests=15 failures=0 errors=0 skipped=0 time=0.002s
+org.cmotb.capture.protocol.RtspAuthTest | tests=18 failures=0 errors=0 skipped=0 time=0.014s
+org.cmotb.capture.protocol.RtspCodecTest | tests=12 failures=0 errors=0 skipped=0 time=0.011s
+org.cmotb.capture.protocol.SdpTest | tests=11 failures=0 errors=0 skipped=0 time=0.008s
+org.cmotb.capture.protocol.SpsParserTest | tests=7 failures=0 errors=0 skipped=0 time=0.0s
+org.cmotb.capture.recording.FrameAnomalyTrackerTest | tests=18 failures=0 errors=0 skipped=0 time=0.008s
+org.cmotb.capture.streaming.RateWindowTest | tests=10 failures=0 errors=0 skipped=0 time=0.055s
+org.cmotb.capture.ui.PreviewLayoutTest | tests=8 failures=0 errors=0 skipped=0 time=0.012s

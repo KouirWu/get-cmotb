@@ -1,0 +1,52 @@
+{
+  "camera_ip": "169.254.31.179",
+  "model_from_label": "CS-C6CN-3B2WFR",
+  "started_at_utc": "2026-12-29T10:26:18.074701+00:00",
+  "credential_supplied": false,
+  "checks": [
+    {
+      "check": "ONVIF GetServices",
+      "port": 8000,
+      "status": "ConnectionResetError",
+      "auth_attempt": "anonymous"
+    },
+    {
+      "check": "ONVIF GetDeviceInformation",
+      "port": 8000,
+      "status": "ConnectionResetError",
+      "auth_attempt": "anonymous"
+    },
+    {
+      "check": "ONVIF GetCapabilities",
+      "port": 8000,
+      "status": "ConnectionResetError",
+      "auth_attempt": "anonymous"
+    },
+    {
+      "check": "ISAPI deviceInfo",
+      "port": 8000,
+      "status": "ConnectionResetError"
+    }
+  ],
+  "rtsp": [
+    {
+      "candidate": "EZVIZ /h264_stream",
+      "status": "rtsp_error",
+      "error_type": "HTTPUnauthorizedError",
+      "error_number": 825242872
+    }
+  ],
+  "tcp_ports": {
+    "80": "timed_out",
+    "443": "timed_out",
+    "554": "open",
+    "8000": "open",
+    "8899": "timed_out"
+  },
+  "onvif": {
+    "responded": false,
+    "imaging": [],
+    "profiles": []
+  },
+  "completed_at_utc": "2026-12-29T10:26:25.431109+00:00"
+}

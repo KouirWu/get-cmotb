@@ -1,0 +1,29 @@
+{
+  "host": "169.254.31.179",
+  "serial_expected": "CS-C6CN-3B2WFR0120190222CCCHC69634868",
+  "time": "2026-12-30 12:36:25",
+  "camera_param_config": {
+    "ok": false,
+    "error": "PyEzvizError: EZVIZ LAN camera-param response is too short"
+  },
+  "front_parameter_ability": {
+    "ok": false,
+    "error": "PyEzvizError: Invalid EZVIZ LAN IPC front-parameter XML"
+  },
+  "legacy_logins": [
+    {
+      "time": "2026-12-30 12:36:26",
+      "mode": "legacy-seedless",
+      "challenge_len": 32,
+      "session_ok": true,
+      "serial": "CS-C6CN-3B2WFR0120190222CCCHC69634868"
+    },
+    {
+      "time": "2026-12-30 12:36:26",
+      "mode": "legacy-seedless",
+      "challenge_len": 32,
+      "session_ok": true,
+      "serial": "CS-C6CN-3B2WFR0120190222CCCHC69634868"
+    }
+  ]
+}
